@@ -8,7 +8,77 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 30 Nov 2026 05:30:52 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 05:35:17 +0000</lastBuildDate>
+    <item>
+      <title>Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion</title>
+      <link>https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models</link>
+      <description>&lt;p&gt;Hugging Face - Blog · score 0.51&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models</guid>
+      <pubDate>Mon, 30 Nov 2026 15:10:01 +0000</pubDate>
+    </item>
+    <item>
+      <title>Anthropic’s CEO is still calling for someone to put the brakes on AI</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown</link>
+      <description>&lt;p&gt;AI | The Verge · score 0.50&lt;/p&gt;&lt;p&gt;Anthropic CEO Dario Amodei is once again calling for a slowdown on AI development, even as the company continues to release new frontier models at a steady pace. In a lengthy post on Monday, Amodei lays out possible legislation for regulating frontier AI, which includes a &amp;quot;speed limit&amp;quot; on using AI to develop next-gen models. […]&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown</guid>
+      <pubDate>Mon, 30 Nov 2026 15:10:04 +0000</pubDate>
+    </item>
+    <item>
+      <title>Apple’s improving Siri AI responses through licensing deals with several news publishers</title>
+      <link>https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc</link>
+      <description>&lt;p&gt;AI | The Verge · score 0.49&lt;/p&gt;&lt;p&gt;Following companies like Meta, Anthropic, and OpenAI, today Apple also announced &amp;quot;commercial partnerships&amp;quot; with several news publishers with the goal of expanding Siri AI&amp;#x27;s ability to respond with &amp;quot;accurate, up-to-date information from the web.&amp;quot; Through these new agreements, Siri AI responses can include &amp;quot;past and real-time reporting&amp;quot; licensed from news publications around the world that […]&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc</guid>
+      <pubDate>Mon, 30 Nov 2026 15:15:41 +0000</pubDate>
+    </item>
+    <item>
+      <title>The Organizational AI Gap</title>
+      <link>https://www.oneusefulthing.org/p/the-organizational-ai-gap</link>
+      <description>&lt;p&gt;One Useful Thing · score 0.47&lt;/p&gt;&lt;p&gt;Single-player AIs in a multiplayer world&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://www.oneusefulthing.org/p/the-organizational-ai-gap</guid>
+      <pubDate>Mon, 30 Nov 2026 22:03:20 +0000</pubDate>
+    </item>
+    <item>
+      <title>Amazon launches AI office apps to challenge Microsoft and Google</title>
+      <link>https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides</link>
+      <description>&lt;p&gt;AI | The Verge · score 0.43&lt;/p&gt;&lt;p&gt;Amazon has introduced a new suite of office apps for documents, spreadsheets, and slideshows in its latest effort to challenge Microsoft 365 and Google Workspace. The Quick Docs, Quick Sheets, and Quick Slides tools announced by Amazon Web Services (AWS) on Monday are specifically designed to support people and agents working together in the cloud, […]&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides</guid>
+      <pubDate>Mon, 30 Nov 2026 13:14:30 +0000</pubDate>
+    </item>
+    <item>
+      <title>Now Jensen Huang says Nvidia will get tough on AI export controls</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance</link>
+      <description>&lt;p&gt;AI | The Verge · score 0.41&lt;/p&gt;&lt;p&gt;Nvidia CEO Jensen Huang has announced plans for the company to &amp;quot;enhance&amp;quot; the compliance, training, and operations processes that are supposed to stop banned countries from getting access to its most advanced AI chips. Nvidia is creating three new roles: Chief Compliance Officer, Chief Security Officer, and Vice President of Global Intelligence/National Security (GINS). The […]&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance</guid>
+      <pubDate>Mon, 30 Nov 2026 15:03:11 +0000</pubDate>
+    </item>
+    <item>
+      <title>AutoFA: Towards Targeted AI Improvement</title>
+      <link>https://huggingface.co/blog/nvidia/autofa</link>
+      <description>&lt;p&gt;Hugging Face - Blog · score 0.38&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://huggingface.co/blog/nvidia/autofa</guid>
+      <pubDate>Mon, 30 Nov 2026 13:56:10 +0000</pubDate>
+    </item>
+    <item>
+      <title>Anthropic says its AI hasn’t broken current encryption standards</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world</link>
+      <description>&lt;p&gt;AI | The Verge · score 0.38&lt;/p&gt;&lt;p&gt;Early Sunday morning (or late Saturday night), Anthropic software engineer Steve Weis posted a cryptic message on X: &amp;quot;Cryptography Incident Review Group,&amp;quot; followed by a link to a bare-bones website. The site listed &amp;quot;a group of cryptographers&amp;quot; from institutions like Stanford, MIT, and IBM Research, whose goal was dealing with advances in the field, including […]&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world</guid>
+      <pubDate>Mon, 30 Nov 2026 23:06:28 +0000</pubDate>
+    </item>
+    <item>
+      <title>OpenAI countersues Apple for allegedly stealing trade secrets</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit</link>
+      <description>&lt;p&gt;AI | The Verge · score 0.36&lt;/p&gt;&lt;p&gt;Apple sued OpenAI for allegedly stealing trade secrets a few months ago, and now OpenAI has responded, claiming that Apple stole confidential information through a former OpenAI employee. In the countersuit filed in California on Friday, the ChatGPT maker also accused Apple of hindering competition, undermining supplier relationships with &amp;quot;threats and coercion,&amp;quot; and using unfair […]&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit</guid>
+      <pubDate>Mon, 30 Nov 2026 19:14:07 +0000</pubDate>
+    </item>
+    <item>
+      <title>Edge AI in wonderland</title>
+      <link>https://huggingface.co/blog/Arm/edge-ai-in-wonderland</link>
+      <description>&lt;p&gt;Hugging Face - Blog · score 0.36&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://huggingface.co/blog/Arm/edge-ai-in-wonderland</guid>
+      <pubDate>Mon, 30 Nov 2026 11:16:32 +0000</pubDate>
+    </item>
     <item>
       <title>Code-driven AI illustrations are more useful than images from dedicated image models</title>
       <link>https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/</link>
@@ -22,6 +92,13 @@
       <description>&lt;p&gt;Simon Willison&amp;#x27;s Weblog · score 0.32&lt;/p&gt;&lt;p&gt;Lenny&amp;#x27;s Podcast: Coding is solved—now what do we do? - Simon Willison I made my second appearance on Lenny Rachitsky&amp;#x27;s podcast this morning (recorded on the 16th of November), a follow-up to our conversation back in April . We talked about what has changed in software engineering over the past twelve months thanks to widespread adoption of coding agents. At one point Lenny asked me if I think we will continue to need experienced engineers, and I said: There are so many skills here around understanding what&amp;#x27;s possible to build, what&amp;#x27;s a good idea to build, what are the trade-offs in these thin…&lt;/p&gt;</description>
       <guid isPermaLink="true">https://simonwillison.net/2026/Nov/29/lennys-podcast/</guid>
       <pubDate>Sun, 29 Nov 2026 23:58:09 +0000</pubDate>
+    </item>
+    <item>
+      <title>Introducing Olmicro: Small, efficient hybrid models built in the open</title>
+      <link>https://huggingface.co/blog/allenai/olmicro</link>
+      <description>&lt;p&gt;Hugging Face - Blog · score 0.32&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://huggingface.co/blog/allenai/olmicro</guid>
+      <pubDate>Mon, 30 Nov 2026 16:17:39 +0000</pubDate>
     </item>
   </channel>
 </rss>
