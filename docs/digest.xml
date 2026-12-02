@@ -8,7 +8,14 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 01 Dec 2026 05:35:17 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 05:34:39 +0000</lastBuildDate>
+    <item>
+      <title>Google reportedly plans to ‘fundamentally shift’ Search with AI</title>
+      <link>https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report</link>
+      <description>&lt;p&gt;AI | The Verge · score 0.54&lt;/p&gt;&lt;p&gt;Google plans to turn Search into a &amp;quot;personal knowledge agent&amp;quot; that knows your interests and can take action on your behalf, according to a report from Business Insider. In an internal roadmap outlining plans for 2027 and beyond, Google Search head Liz Reid reportedly says she wants to &amp;quot;fundamentally shift the perception of Google Search […]&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report</guid>
+      <pubDate>Tue, 01 Dec 2026 20:45:10 +0000</pubDate>
+    </item>
     <item>
       <title>Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion</title>
       <link>https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models</link>
@@ -17,18 +24,18 @@
       <pubDate>Mon, 30 Nov 2026 15:10:01 +0000</pubDate>
     </item>
     <item>
-      <title>Anthropic’s CEO is still calling for someone to put the brakes on AI</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown</link>
-      <description>&lt;p&gt;AI | The Verge · score 0.50&lt;/p&gt;&lt;p&gt;Anthropic CEO Dario Amodei is once again calling for a slowdown on AI development, even as the company continues to release new frontier models at a steady pace. In a lengthy post on Monday, Amodei lays out possible legislation for regulating frontier AI, which includes a &amp;quot;speed limit&amp;quot; on using AI to develop next-gen models. […]&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown</guid>
-      <pubDate>Mon, 30 Nov 2026 15:10:04 +0000</pubDate>
+      <title>Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments</title>
+      <link>https://huggingface.co/blog/allenai/dr-tulu2</link>
+      <description>&lt;p&gt;Hugging Face - Blog · score 0.48&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://huggingface.co/blog/allenai/dr-tulu2</guid>
+      <pubDate>Tue, 01 Dec 2026 15:56:55 +0000</pubDate>
     </item>
     <item>
-      <title>Apple’s improving Siri AI responses through licensing deals with several news publishers</title>
-      <link>https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc</link>
-      <description>&lt;p&gt;AI | The Verge · score 0.49&lt;/p&gt;&lt;p&gt;Following companies like Meta, Anthropic, and OpenAI, today Apple also announced &amp;quot;commercial partnerships&amp;quot; with several news publishers with the goal of expanding Siri AI&amp;#x27;s ability to respond with &amp;quot;accurate, up-to-date information from the web.&amp;quot; Through these new agreements, Siri AI responses can include &amp;quot;past and real-time reporting&amp;quot; licensed from news publications around the world that […]&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc</guid>
-      <pubDate>Mon, 30 Nov 2026 15:15:41 +0000</pubDate>
+      <title>Anthropic seemed poised to end privacy — then its research dropped</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped</link>
+      <description>&lt;p&gt;AI | The Verge · score 0.47&lt;/p&gt;&lt;p&gt;For days, the AI world&amp;#x27;s rumor mill has been running rampant - not about alleged Chinese spies or massive IPOs, but the end of internet encryption as we know it. High-profile commentators feared an internal Anthropic AI model had cracked 2048-bit RSA, an encryption standard vital to internet platforms, financial infrastructure, and cryptocurrency. With the […]&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped</guid>
+      <pubDate>Tue, 01 Dec 2026 21:07:43 +0000</pubDate>
     </item>
     <item>
       <title>The Organizational AI Gap</title>
@@ -38,18 +45,11 @@
       <pubDate>Mon, 30 Nov 2026 22:03:20 +0000</pubDate>
     </item>
     <item>
-      <title>Amazon launches AI office apps to challenge Microsoft and Google</title>
-      <link>https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides</link>
-      <description>&lt;p&gt;AI | The Verge · score 0.43&lt;/p&gt;&lt;p&gt;Amazon has introduced a new suite of office apps for documents, spreadsheets, and slideshows in its latest effort to challenge Microsoft 365 and Google Workspace. The Quick Docs, Quick Sheets, and Quick Slides tools announced by Amazon Web Services (AWS) on Monday are specifically designed to support people and agents working together in the cloud, […]&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides</guid>
-      <pubDate>Mon, 30 Nov 2026 13:14:30 +0000</pubDate>
-    </item>
-    <item>
-      <title>Now Jensen Huang says Nvidia will get tough on AI export controls</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance</link>
-      <description>&lt;p&gt;AI | The Verge · score 0.41&lt;/p&gt;&lt;p&gt;Nvidia CEO Jensen Huang has announced plans for the company to &amp;quot;enhance&amp;quot; the compliance, training, and operations processes that are supposed to stop banned countries from getting access to its most advanced AI chips. Nvidia is creating three new roles: Chief Compliance Officer, Chief Security Officer, and Vice President of Global Intelligence/National Security (GINS). The […]&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance</guid>
-      <pubDate>Mon, 30 Nov 2026 15:03:11 +0000</pubDate>
+      <title>Google will allow you to opt out of AI training without losing your search history</title>
+      <link>https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history</link>
+      <description>&lt;p&gt;AI | The Verge · score 0.39&lt;/p&gt;&lt;p&gt;Google is rolling out a new setting that lets you block its AI models from training on your activity without turning off your search history, as reported earlier by TechCrunch. It&amp;#x27;s a reversal of a policy change from earlier this year, which required you to switch off the &amp;quot;Search Services History&amp;quot; option to block AI […]&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history</guid>
+      <pubDate>Tue, 01 Dec 2026 22:15:33 +0000</pubDate>
     </item>
     <item>
       <title>AutoFA: Towards Targeted AI Improvement</title>
@@ -80,25 +80,18 @@
       <pubDate>Mon, 30 Nov 2026 11:16:32 +0000</pubDate>
     </item>
     <item>
-      <title>Code-driven AI illustrations are more useful than images from dedicated image models</title>
-      <link>https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/</link>
-      <description>&lt;p&gt;Simon Willison&amp;#x27;s Weblog · score 0.34&lt;/p&gt;&lt;p&gt;An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative &amp;quot;design&amp;quot; than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as discussed here previously ), you&amp;#x27;re very likely to get a useful result, and you may even get one that&amp;#x27;s aesthetically impressive. Most importantly, because these images are defined using code you (or the model) can make further edits to them without any of the weirdness that comes from iterating with a text-input, image-output model. Poster des…&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/</guid>
-      <pubDate>Sat, 28 Nov 2026 17:45:40 +0000</pubDate>
-    </item>
-    <item>
-      <title>Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison</title>
+      <title>Lenny's Podcast: Coding is solved—now what do we do?</title>
       <link>https://simonwillison.net/2026/Nov/29/lennys-podcast/</link>
-      <description>&lt;p&gt;Simon Willison&amp;#x27;s Weblog · score 0.32&lt;/p&gt;&lt;p&gt;Lenny&amp;#x27;s Podcast: Coding is solved—now what do we do? - Simon Willison I made my second appearance on Lenny Rachitsky&amp;#x27;s podcast this morning (recorded on the 16th of November), a follow-up to our conversation back in April . We talked about what has changed in software engineering over the past twelve months thanks to widespread adoption of coding agents. At one point Lenny asked me if I think we will continue to need experienced engineers, and I said: There are so many skills here around understanding what&amp;#x27;s possible to build, what&amp;#x27;s a good idea to build, what are the trade-offs in these thin…&lt;/p&gt;</description>
+      <description>&lt;p&gt;Simon Willison&amp;#x27;s Weblog · score 0.33&lt;/p&gt;&lt;p&gt;I made my second appearance on Lenny Rachitsky&amp;#x27;s podcast this morning (recorded on the 16th of November), a follow-up to our conversation back in April . We talked about what has changed in software engineering over the past twelve months thanks to widespread adoption of coding agents. At one point Lenny asked me if I think we will continue to need experienced engineers, and I said: There are so many skills here around understanding what&amp;#x27;s possible to build, what&amp;#x27;s a good idea to build, what are the trade-offs in these things that we decide to go ahead and build? What are the characteristics…&lt;/p&gt;</description>
       <guid isPermaLink="true">https://simonwillison.net/2026/Nov/29/lennys-podcast/</guid>
       <pubDate>Sun, 29 Nov 2026 23:58:09 +0000</pubDate>
     </item>
     <item>
-      <title>Introducing Olmicro: Small, efficient hybrid models built in the open</title>
-      <link>https://huggingface.co/blog/allenai/olmicro</link>
-      <description>&lt;p&gt;Hugging Face - Blog · score 0.32&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://huggingface.co/blog/allenai/olmicro</guid>
-      <pubDate>Mon, 30 Nov 2026 16:17:39 +0000</pubDate>
+      <title>Nvidia reveals AI servers designed for SpaceX satellites that will launch next year</title>
+      <link>https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space</link>
+      <description>&lt;p&gt;AI | The Verge · score 0.33&lt;/p&gt;&lt;p&gt;Nvidia says it worked with SpaceX to co-design a new Kyber Galaxy AI server setup that can connect 72 Nvidia Rubin GPUs and 36 Vera CPUs in space. They say it fits the same compute density of servers made to operate on the ground into a package that&amp;#x27;s one-third of the space, built for cableless, […]&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space</guid>
+      <pubDate>Tue, 01 Dec 2026 14:55:32 +0000</pubDate>
     </item>
   </channel>
 </rss>
