@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 02 Dec 2026 05:34:39 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 05:35:07 +0000</lastBuildDate>
     <item>
       <title>Google reportedly plans to ‘fundamentally shift’ Search with AI</title>
       <link>https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report</link>
@@ -24,11 +24,11 @@
       <pubDate>Mon, 30 Nov 2026 15:10:01 +0000</pubDate>
     </item>
     <item>
-      <title>Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments</title>
-      <link>https://huggingface.co/blog/allenai/dr-tulu2</link>
-      <description>&lt;p&gt;Hugging Face - Blog · score 0.48&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://huggingface.co/blog/allenai/dr-tulu2</guid>
-      <pubDate>Tue, 01 Dec 2026 15:56:55 +0000</pubDate>
+      <title>OpenAI just dropped the cost of Dots by $80 a month</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign</link>
+      <description>&lt;p&gt;AI | The Verge · score 0.51&lt;/p&gt;&lt;p&gt;OpenAI&amp;#x27;s Dots AI agents will be available on ChatGPT&amp;#x27;s $20-per-month Plus tier beginning today, the company announced. OpenAI originally launched Dots in September, but they were first available on ChatGPT Pro tiers, which start at $100 per month, and for Business Premium and Enterprise users. Dots are also coming to the European Economic Area, the […]&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign</guid>
+      <pubDate>Wed, 02 Dec 2026 14:30:00 +0000</pubDate>
     </item>
     <item>
       <title>Anthropic seemed poised to end privacy — then its research dropped</title>
@@ -45,6 +45,13 @@
       <pubDate>Mon, 30 Nov 2026 22:03:20 +0000</pubDate>
     </item>
     <item>
+      <title>Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning</title>
+      <link>https://huggingface.co/blog/allenai/molmoweb2</link>
+      <description>&lt;p&gt;Hugging Face - Blog · score 0.41&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://huggingface.co/blog/allenai/molmoweb2</guid>
+      <pubDate>Wed, 02 Dec 2026 15:59:23 +0000</pubDate>
+    </item>
+    <item>
       <title>Google will allow you to opt out of AI training without losing your search history</title>
       <link>https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history</link>
       <description>&lt;p&gt;AI | The Verge · score 0.39&lt;/p&gt;&lt;p&gt;Google is rolling out a new setting that lets you block its AI models from training on your activity without turning off your search history, as reported earlier by TechCrunch. It&amp;#x27;s a reversal of a policy change from earlier this year, which required you to switch off the &amp;quot;Search Services History&amp;quot; option to block AI […]&lt;/p&gt;</description>
@@ -59,20 +66,6 @@
       <pubDate>Mon, 30 Nov 2026 13:56:10 +0000</pubDate>
     </item>
     <item>
-      <title>Anthropic says its AI hasn’t broken current encryption standards</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world</link>
-      <description>&lt;p&gt;AI | The Verge · score 0.38&lt;/p&gt;&lt;p&gt;Early Sunday morning (or late Saturday night), Anthropic software engineer Steve Weis posted a cryptic message on X: &amp;quot;Cryptography Incident Review Group,&amp;quot; followed by a link to a bare-bones website. The site listed &amp;quot;a group of cryptographers&amp;quot; from institutions like Stanford, MIT, and IBM Research, whose goal was dealing with advances in the field, including […]&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world</guid>
-      <pubDate>Mon, 30 Nov 2026 23:06:28 +0000</pubDate>
-    </item>
-    <item>
-      <title>OpenAI countersues Apple for allegedly stealing trade secrets</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit</link>
-      <description>&lt;p&gt;AI | The Verge · score 0.36&lt;/p&gt;&lt;p&gt;Apple sued OpenAI for allegedly stealing trade secrets a few months ago, and now OpenAI has responded, claiming that Apple stole confidential information through a former OpenAI employee. In the countersuit filed in California on Friday, the ChatGPT maker also accused Apple of hindering competition, undermining supplier relationships with &amp;quot;threats and coercion,&amp;quot; and using unfair […]&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit</guid>
-      <pubDate>Mon, 30 Nov 2026 19:14:07 +0000</pubDate>
-    </item>
-    <item>
       <title>Edge AI in wonderland</title>
       <link>https://huggingface.co/blog/Arm/edge-ai-in-wonderland</link>
       <description>&lt;p&gt;Hugging Face - Blog · score 0.36&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
@@ -80,18 +73,46 @@
       <pubDate>Mon, 30 Nov 2026 11:16:32 +0000</pubDate>
     </item>
     <item>
-      <title>Lenny's Podcast: Coding is solved—now what do we do?</title>
-      <link>https://simonwillison.net/2026/Nov/29/lennys-podcast/</link>
-      <description>&lt;p&gt;Simon Willison&amp;#x27;s Weblog · score 0.33&lt;/p&gt;&lt;p&gt;I made my second appearance on Lenny Rachitsky&amp;#x27;s podcast this morning (recorded on the 16th of November), a follow-up to our conversation back in April . We talked about what has changed in software engineering over the past twelve months thanks to widespread adoption of coding agents. At one point Lenny asked me if I think we will continue to need experienced engineers, and I said: There are so many skills here around understanding what&amp;#x27;s possible to build, what&amp;#x27;s a good idea to build, what are the trade-offs in these things that we decide to go ahead and build? What are the characteristics…&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://simonwillison.net/2026/Nov/29/lennys-podcast/</guid>
-      <pubDate>Sun, 29 Nov 2026 23:58:09 +0000</pubDate>
+      <title>Quoting Matthew Prince</title>
+      <link>https://simonwillison.net/2026/Dec/3/matthew-prince/</link>
+      <description>&lt;p&gt;Simon Willison&amp;#x27;s Weblog · score 0.36&lt;/p&gt;&lt;p&gt;Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it’s a big deal. No, we can’t give you all the details yet. But it is urgent to move encrypted systems to post-quantum (maybe more appropriately called post-AI) standards. — Matthew Prince , Cloudflare CEO, on the Joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition to post-quantum cryptography Tags: apple , anthropic , encryption , openai , oracle , microsoft , security , google , ai-security-research , amazon , cloudflare&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/3/matthew-prince/</guid>
+      <pubDate>Thu, 03 Dec 2026 05:06:41 +0000</pubDate>
     </item>
     <item>
-      <title>Nvidia reveals AI servers designed for SpaceX satellites that will launch next year</title>
-      <link>https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space</link>
-      <description>&lt;p&gt;AI | The Verge · score 0.33&lt;/p&gt;&lt;p&gt;Nvidia says it worked with SpaceX to co-design a new Kyber Galaxy AI server setup that can connect 72 Nvidia Rubin GPUs and 36 Vera CPUs in space. They say it fits the same compute density of servers made to operate on the ground into a package that&amp;#x27;s one-third of the space, built for cableless, […]&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space</guid>
-      <pubDate>Tue, 01 Dec 2026 14:55:32 +0000</pubDate>
+      <title>Instagram bans ‘unlabeled realistic AI content’ from recommendations</title>
+      <link>https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked</link>
+      <description>&lt;p&gt;AI | The Verge · score 0.35&lt;/p&gt;&lt;p&gt;Meta is introducing new rules to help Instagram and Facebook users avoid seeing AI fakes in their feed that haven&amp;#x27;t been clearly labeled. In new changes announced today, Meta says its expanding AI labeling requirements to include photorealistic images, alongside making &amp;quot;unlabeled realistic AI content&amp;quot; ineligible to appear in recommendations. The new image labeling rule […]&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked</guid>
+      <pubDate>Wed, 02 Dec 2026 16:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Google makes it easier to find your favorite websites in Search, Discover, and AI Mode</title>
+      <link>https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries</link>
+      <description>&lt;p&gt;AI | The Verge · score 0.34&lt;/p&gt;&lt;p&gt;Google is rolling out Search updates that aim to surface more of your preferred websites and help publishers see how often they&amp;#x27;re appearing in AI Search features. One of the changes is a unified &amp;quot;Favorites&amp;quot; feature, which allows you to see more content from your go-to websites across Top Stories, Discover, AI Mode, and Search […]&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries</guid>
+      <pubDate>Wed, 02 Dec 2026 12:27:57 +0000</pubDate>
+    </item>
+    <item>
+      <title>Google says its new Gemini 4 voice model is faster — and can speak before you do</title>
+      <link>https://www.theverge.com/tech/1048977/google-gemini-4-live-launch</link>
+      <description>&lt;p&gt;AI | The Verge · score 0.34&lt;/p&gt;&lt;p&gt;Google is launching Gemini 4 Live, the latest version of its voice AI model that the company says can respond three times faster than the previous generation. As part of this update, Google is rolling out a &amp;quot;proactive video&amp;quot; option to developers, which allows the AI chatbot to analyze a live camera feed or screen […]&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://www.theverge.com/tech/1048977/google-gemini-4-live-launch</guid>
+      <pubDate>Wed, 02 Dec 2026 19:01:43 +0000</pubDate>
+    </item>
+    <item>
+      <title>TED-Fuse: Tri-Expert Dynamic Evidential Fusion for Carotid Ultrasound Stroke Risk Stratification</title>
+      <link>https://arxiv.org/abs/2612.00780v1</link>
+      <description>&lt;p&gt;arXiv Query: search_query=all:ultrasound AND all:segmentation&amp;amp;id_list=&amp;amp;start=0&amp;amp;… · score 0.31&lt;/p&gt;&lt;p&gt;Carotid ultrasound enables non-invasive, vessel-specific assessment to support stroke-risk evaluation and treatment planning, motivating an image-level analysis in which each record represents an examined vessel at a defined anatomical site. Different sides and arterial segments can present distinct local findings and therefore warrant separate clinical assessment. However, clinically relevant evidence is distributed across heterogeneous imaging, anatomical, and demographic sources. We propose tri-expert dynamic evidential fusion (TED-Fuse), a five-modality framework integrating vessel morpho…&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.00780v1</guid>
+      <pubDate>Tue, 01 Dec 2026 02:38:45 +0000</pubDate>
+    </item>
+    <item>
+      <title>Voice Code Bench joins the Open ASR Leaderboard</title>
+      <link>https://huggingface.co/blog/voice-code-bench</link>
+      <description>&lt;p&gt;Hugging Face - Blog · score 0.31&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://huggingface.co/blog/voice-code-bench</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
