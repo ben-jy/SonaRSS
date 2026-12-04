@@ -8,69 +8,97 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 03 Dec 2026 05:35:07 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 05:28:30 +0000</lastBuildDate>
     <item>
-      <title>Google reportedly plans to ‘fundamentally shift’ Search with AI</title>
-      <link>https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report</link>
-      <description>&lt;p&gt;AI | The Verge · score 0.54&lt;/p&gt;&lt;p&gt;Google plans to turn Search into a &amp;quot;personal knowledge agent&amp;quot; that knows your interests and can take action on your behalf, according to a report from Business Insider. In an internal roadmap outlining plans for 2027 and beyond, Google Search head Liz Reid reportedly says she wants to &amp;quot;fundamentally shift the perception of Google Search […]&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report</guid>
-      <pubDate>Tue, 01 Dec 2026 20:45:10 +0000</pubDate>
+      <title>Google has a new game-making tool for ‘co-creation’ with AI</title>
+      <link>https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming</link>
+      <description>&lt;p&gt;AI | The Verge · score 0.53&lt;/p&gt;&lt;p&gt;Google is announcing a new experimental AI game-making tool called Pillowfort that&amp;#x27;s designed for &amp;quot;co-creation with AI,&amp;quot; according to a blog post. Pillowfort powered by the Gemini 4 model family, and lets people build, iterate on, and publish 2D and 3D games. Google says that studios including Ustwo (which is separate from Monument Valley developer […]&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming</guid>
+      <pubDate>Thu, 03 Dec 2026 18:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion</title>
-      <link>https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models</link>
-      <description>&lt;p&gt;Hugging Face - Blog · score 0.51&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models</guid>
-      <pubDate>Mon, 30 Nov 2026 15:10:01 +0000</pubDate>
+      <title>Molmo 3: Bringing 3D understanding and grounding to an open vision-language model</title>
+      <link>https://huggingface.co/blog/allenai/molmo3</link>
+      <description>&lt;p&gt;Hugging Face - Blog · score 0.50&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://huggingface.co/blog/allenai/molmo3</guid>
+      <pubDate>Thu, 03 Dec 2026 15:55:32 +0000</pubDate>
     </item>
     <item>
-      <title>OpenAI just dropped the cost of Dots by $80 a month</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign</link>
-      <description>&lt;p&gt;AI | The Verge · score 0.51&lt;/p&gt;&lt;p&gt;OpenAI&amp;#x27;s Dots AI agents will be available on ChatGPT&amp;#x27;s $20-per-month Plus tier beginning today, the company announced. OpenAI originally launched Dots in September, but they were first available on ChatGPT Pro tiers, which start at $100 per month, and for Business Premium and Enterprise users. Dots are also coming to the European Economic Area, the […]&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign</guid>
-      <pubDate>Wed, 02 Dec 2026 14:30:00 +0000</pubDate>
+      <title>SonoMeasure: Beyond Visual Recognition Toward Quantitative Ultrasound Understanding</title>
+      <link>https://arxiv.org/abs/2612.04991v1</link>
+      <description>&lt;p&gt;arXiv Query: search_query=all:ultrasound AND all:segmentation&amp;amp;id_list=&amp;amp;start=0&amp;amp;… · score 0.50&lt;/p&gt;&lt;p&gt;Vision-language models (VLMs) have shown promising performance in ultrasound understanding, yet existing benchmarks primarily assess categorical recognition and reasoning, leaving their quantitative measurement capabilities largely unexplored. We introduce SonoMeasure, a benchmark comprising 33,577 ultrasound images from 22 public datasets and 140,552 continuous question-answer pairs. SonoMeasure evaluates two complementary task families: radiomic-style lesion quantification, covering geometric and regional intensity-based features, and anatomical biometry across diverse clinical applications…&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.04991v1</guid>
+      <pubDate>Thu, 03 Dec 2026 04:57:37 +0000</pubDate>
     </item>
     <item>
-      <title>Anthropic seemed poised to end privacy — then its research dropped</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped</link>
-      <description>&lt;p&gt;AI | The Verge · score 0.47&lt;/p&gt;&lt;p&gt;For days, the AI world&amp;#x27;s rumor mill has been running rampant - not about alleged Chinese spies or massive IPOs, but the end of internet encryption as we know it. High-profile commentators feared an internal Anthropic AI model had cracked 2048-bit RSA, an encryption standard vital to internet platforms, financial infrastructure, and cryptocurrency. With the […]&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped</guid>
-      <pubDate>Tue, 01 Dec 2026 21:07:43 +0000</pubDate>
+      <title>LinkedIn still has a ton of AI posts</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase</link>
+      <description>&lt;p&gt;AI | The Verge · score 0.50&lt;/p&gt;&lt;p&gt;The AI content detection company GPTZero says its results show the percentage of LinkedIn posts it detected as written entirely with AI jumped from about 30 percent in March to 42 percent in July, reports Bloomberg. That&amp;#x27;s despite a policy announced in May to limit the visibility of AI slop posts, comments, and responses on […]&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase</guid>
+      <pubDate>Thu, 03 Dec 2026 17:30:05 +0000</pubDate>
     </item>
     <item>
-      <title>The Organizational AI Gap</title>
-      <link>https://www.oneusefulthing.org/p/the-organizational-ai-gap</link>
-      <description>&lt;p&gt;One Useful Thing · score 0.47&lt;/p&gt;&lt;p&gt;Single-player AIs in a multiplayer world&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://www.oneusefulthing.org/p/the-organizational-ai-gap</guid>
-      <pubDate>Mon, 30 Nov 2026 22:03:20 +0000</pubDate>
+      <title>Silicon Valley, is this your king?</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress</link>
+      <description>&lt;p&gt;AI | The Verge · score 0.48&lt;/p&gt;&lt;p&gt;You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn&amp;#x27;t possibly do without him, that he was ferociously competent and had negotiated supply chain deals no one else possibly could. And what I saw in the Senate Banking […]&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress</guid>
+      <pubDate>Thu, 03 Dec 2026 23:15:00 +0000</pubDate>
     </item>
     <item>
-      <title>Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning</title>
-      <link>https://huggingface.co/blog/allenai/molmoweb2</link>
-      <description>&lt;p&gt;Hugging Face - Blog · score 0.41&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://huggingface.co/blog/allenai/molmoweb2</guid>
-      <pubDate>Wed, 02 Dec 2026 15:59:23 +0000</pubDate>
+      <title>GMPP: Geometry-Aware Multi-Prototype Prompting for Training-Free Cross-Domain One-Shot Medical Image Segmentation</title>
+      <link>https://arxiv.org/abs/2612.05237v1</link>
+      <description>&lt;p&gt;arXiv Query: search_query=all:&amp;quot;foundation model&amp;quot; AND all:medical AND all:segmen… · score 0.47&lt;/p&gt;&lt;p&gt;Cross-domain one-shot medical image segmentation aims to delineate anatomical structures in unseen target domains using one annotated support example. Existing methods commonly require medical source-domain training, whereas training-free approaches must overcome the natural-to-medical gap of foundation models, which can impair support representations and prompt selection. We propose Geometry-Aware Multi-Prototype Prompting (GMPP), integrating frozen DINOv2 and Segment Anything Model (SAM). GMPP fuses intermediate DINOv2 layers for transferable structural features. Adaptive regional prototype…&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.05237v1</guid>
+      <pubDate>Thu, 03 Dec 2026 08:30:50 +0000</pubDate>
     </item>
     <item>
-      <title>Google will allow you to opt out of AI training without losing your search history</title>
-      <link>https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history</link>
-      <description>&lt;p&gt;AI | The Verge · score 0.39&lt;/p&gt;&lt;p&gt;Google is rolling out a new setting that lets you block its AI models from training on your activity without turning off your search history, as reported earlier by TechCrunch. It&amp;#x27;s a reversal of a policy change from earlier this year, which required you to switch off the &amp;quot;Search Services History&amp;quot; option to block AI […]&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history</guid>
-      <pubDate>Tue, 01 Dec 2026 22:15:33 +0000</pubDate>
+      <title>Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement</link>
+      <description>&lt;p&gt;AI | The Verge · score 0.47&lt;/p&gt;&lt;p&gt;An alliance of major US tech giants is calling for organizations to swiftly adopt advanced encryption standards across their systems, backing US government ‌guidance for bolstering protections in light of evolving threats posed by AI. The joint statement - issued by Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle - follows a warning from […]&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement</guid>
+      <pubDate>Thu, 03 Dec 2026 10:28:30 +0000</pubDate>
     </item>
     <item>
-      <title>AutoFA: Towards Targeted AI Improvement</title>
-      <link>https://huggingface.co/blog/nvidia/autofa</link>
-      <description>&lt;p&gt;Hugging Face - Blog · score 0.38&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://huggingface.co/blog/nvidia/autofa</guid>
-      <pubDate>Mon, 30 Nov 2026 13:56:10 +0000</pubDate>
+      <title>OpenAI slapped with a human rights complaint over its climate pollution</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate</link>
+      <description>&lt;p&gt;AI | The Verge · score 0.45&lt;/p&gt;&lt;p&gt;OpenAI is failing to prevent &amp;quot;human rights harms&amp;quot; brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges. The complaint makes the case that OpenAI is &amp;quot;failing to take adequate action to prevent or mitigate the human rights harms to […]&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate</guid>
+      <pubDate>Thu, 03 Dec 2026 20:22:46 +0000</pubDate>
     </item>
     <item>
-      <title>Edge AI in wonderland</title>
-      <link>https://huggingface.co/blog/Arm/edge-ai-in-wonderland</link>
-      <description>&lt;p&gt;Hugging Face - Blog · score 0.36&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://huggingface.co/blog/Arm/edge-ai-in-wonderland</guid>
-      <pubDate>Mon, 30 Nov 2026 11:16:32 +0000</pubDate>
+      <title>My AI shopping agent failed me on Black Friday</title>
+      <link>https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test</link>
+      <description>&lt;p&gt;AI | The Verge · score 0.42&lt;/p&gt;&lt;p&gt;Leading up to the holiday shopping season, tech companies have introduced consumer-facing bots that can read a person&amp;#x27;s email, browse the web, and supposedly make purchases on their behalf. The promise is that AI could search for items, go through the checkout process on retailers&amp;#x27; sites, and autonomously complete purchases once a human user approves […]&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test</guid>
+      <pubDate>Thu, 03 Dec 2026 17:42:52 +0000</pubDate>
+    </item>
+    <item>
+      <title>Amazon bans AI toys that taught kids about bondage and finding knives</title>
+      <link>https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns</link>
+      <description>&lt;p&gt;AI | The Verge · score 0.42&lt;/p&gt;&lt;p&gt;Amazon is cracking down on the sale of AI-enabled toys after researchers found that several examples didn&amp;#x27;t have appropriate guardrails for interacting with children. The retail giant says sellers of AI toys will now be required to proactively obtain its approval before listing the products, and the US PIRG Education Fund reports that Amazon is […]&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns</guid>
+      <pubDate>Thu, 03 Dec 2026 16:24:27 +0000</pubDate>
+    </item>
+    <item>
+      <title>Welcome Qwen 4: Cutting-edge intelligence on-device</title>
+      <link>https://huggingface.co/blog/qwen4</link>
+      <description>&lt;p&gt;Hugging Face - Blog · score 0.40&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://huggingface.co/blog/qwen4</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Rumors of the encryption AI apocalypse keep coming</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors</link>
+      <description>&lt;p&gt;AI | The Verge · score 0.39&lt;/p&gt;&lt;p&gt;The warnings have become dire. &amp;quot;Do not ignore this. Do not underestimate it,&amp;quot; Cloudflare CEO Matthew Prince wrote on X. &amp;quot;hearing … it&amp;#x27;s probably over for [Bitcoin],&amp;quot; read a popular X post. More advanced encryption standards are needed &amp;quot;as soon as possible,&amp;quot; declared a group of some of the world&amp;#x27;s most powerful tech companies. Rumors […]&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors</guid>
+      <pubDate>Thu, 03 Dec 2026 22:59:14 +0000</pubDate>
+    </item>
+    <item>
+      <title>ICE: One Input Corrector for Many Frozen Models Across Unseen Domains</title>
+      <link>https://arxiv.org/abs/2612.05649v1</link>
+      <description>&lt;p&gt;arXiv Query: search_query=all:ultrasound AND all:segmentation&amp;amp;id_list=&amp;amp;start=0&amp;amp;… · score 0.36&lt;/p&gt;&lt;p&gt;Segmentation models often degrade under imaging shifts in unseen domains, yet requiring each predictor to absorb these shifts through its own parameters or internal representations ties robustness to individual weights. Rather than adapting every deployed model separately, decoupling imaging-shift adaptation into the shared input space allows multiple frozen experts to reuse one structure-preserving correction without overfitting to a single architecture. We introduce ICE, an Input Corrector for frozEn segmenters trained on source-domain data with feedback from a small set of heterogeneous fr…&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.05649v1</guid>
+      <pubDate>Thu, 03 Dec 2026 13:11:11 +0000</pubDate>
     </item>
     <item>
       <title>Quoting Matthew Prince</title>
@@ -80,39 +108,11 @@
       <pubDate>Thu, 03 Dec 2026 05:06:41 +0000</pubDate>
     </item>
     <item>
-      <title>Instagram bans ‘unlabeled realistic AI content’ from recommendations</title>
-      <link>https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked</link>
-      <description>&lt;p&gt;AI | The Verge · score 0.35&lt;/p&gt;&lt;p&gt;Meta is introducing new rules to help Instagram and Facebook users avoid seeing AI fakes in their feed that haven&amp;#x27;t been clearly labeled. In new changes announced today, Meta says its expanding AI labeling requirements to include photorealistic images, alongside making &amp;quot;unlabeled realistic AI content&amp;quot; ineligible to appear in recommendations. The new image labeling rule […]&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked</guid>
-      <pubDate>Wed, 02 Dec 2026 16:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Google makes it easier to find your favorite websites in Search, Discover, and AI Mode</title>
-      <link>https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries</link>
-      <description>&lt;p&gt;AI | The Verge · score 0.34&lt;/p&gt;&lt;p&gt;Google is rolling out Search updates that aim to surface more of your preferred websites and help publishers see how often they&amp;#x27;re appearing in AI Search features. One of the changes is a unified &amp;quot;Favorites&amp;quot; feature, which allows you to see more content from your go-to websites across Top Stories, Discover, AI Mode, and Search […]&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries</guid>
-      <pubDate>Wed, 02 Dec 2026 12:27:57 +0000</pubDate>
-    </item>
-    <item>
-      <title>Google says its new Gemini 4 voice model is faster — and can speak before you do</title>
-      <link>https://www.theverge.com/tech/1048977/google-gemini-4-live-launch</link>
-      <description>&lt;p&gt;AI | The Verge · score 0.34&lt;/p&gt;&lt;p&gt;Google is launching Gemini 4 Live, the latest version of its voice AI model that the company says can respond three times faster than the previous generation. As part of this update, Google is rolling out a &amp;quot;proactive video&amp;quot; option to developers, which allows the AI chatbot to analyze a live camera feed or screen […]&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://www.theverge.com/tech/1048977/google-gemini-4-live-launch</guid>
-      <pubDate>Wed, 02 Dec 2026 19:01:43 +0000</pubDate>
-    </item>
-    <item>
-      <title>TED-Fuse: Tri-Expert Dynamic Evidential Fusion for Carotid Ultrasound Stroke Risk Stratification</title>
-      <link>https://arxiv.org/abs/2612.00780v1</link>
-      <description>&lt;p&gt;arXiv Query: search_query=all:ultrasound AND all:segmentation&amp;amp;id_list=&amp;amp;start=0&amp;amp;… · score 0.31&lt;/p&gt;&lt;p&gt;Carotid ultrasound enables non-invasive, vessel-specific assessment to support stroke-risk evaluation and treatment planning, motivating an image-level analysis in which each record represents an examined vessel at a defined anatomical site. Different sides and arterial segments can present distinct local findings and therefore warrant separate clinical assessment. However, clinically relevant evidence is distributed across heterogeneous imaging, anatomical, and demographic sources. We propose tri-expert dynamic evidential fusion (TED-Fuse), a five-modality framework integrating vessel morpho…&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.00780v1</guid>
-      <pubDate>Tue, 01 Dec 2026 02:38:45 +0000</pubDate>
-    </item>
-    <item>
-      <title>Voice Code Bench joins the Open ASR Leaderboard</title>
-      <link>https://huggingface.co/blog/voice-code-bench</link>
-      <description>&lt;p&gt;Hugging Face - Blog · score 0.31&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://huggingface.co/blog/voice-code-bench</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <title>The head of Zocdoc is preparing for a world without websites</title>
+      <link>https://www.theverge.com/podcast/1047236/zocdoc-ceo-oliver-kharraz-healthcare-ai-agents-doctors-medical-web-apps</link>
+      <description>&lt;p&gt;AI | The Verge · score 0.35&lt;/p&gt;&lt;p&gt;Today, I’m talking with Dr. Oliver Kharraz, CEO of Zocdoc, the app that lets you book healthcare appointments. I last talked to Oliver a little over a year ago, and he told me back then he wasn’t worried about AI agents disrupting Zocdoc by booking directly with doctors and clinics. I’ve referenced that conversation a […]&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://www.theverge.com/podcast/1047236/zocdoc-ceo-oliver-kharraz-healthcare-ai-agents-doctors-medical-web-apps</guid>
+      <pubDate>Thu, 03 Dec 2026 15:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
