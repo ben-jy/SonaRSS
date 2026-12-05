@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 04 Dec 2026 05:28:30 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 05:26:50 +0000</lastBuildDate>
     <item>
       <title>Google has a new game-making tool for ‘co-creation’ with AI</title>
       <link>https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming</link>
@@ -52,18 +52,18 @@
       <pubDate>Thu, 03 Dec 2026 08:30:50 +0000</pubDate>
     </item>
     <item>
-      <title>Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement</link>
-      <description>&lt;p&gt;AI | The Verge · score 0.47&lt;/p&gt;&lt;p&gt;An alliance of major US tech giants is calling for organizations to swiftly adopt advanced encryption standards across their systems, backing US government ‌guidance for bolstering protections in light of evolving threats posed by AI. The joint statement - issued by Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle - follows a warning from […]&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement</guid>
-      <pubDate>Thu, 03 Dec 2026 10:28:30 +0000</pubDate>
-    </item>
-    <item>
       <title>OpenAI slapped with a human rights complaint over its climate pollution</title>
       <link>https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate</link>
       <description>&lt;p&gt;AI | The Verge · score 0.45&lt;/p&gt;&lt;p&gt;OpenAI is failing to prevent &amp;quot;human rights harms&amp;quot; brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges. The complaint makes the case that OpenAI is &amp;quot;failing to take adequate action to prevent or mitigate the human rights harms to […]&lt;/p&gt;</description>
       <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate</guid>
       <pubDate>Thu, 03 Dec 2026 20:22:46 +0000</pubDate>
+    </item>
+    <item>
+      <title>Ash: a leading Physical AI model built for the edge</title>
+      <link>https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model</link>
+      <description>&lt;p&gt;Hugging Face - Blog · score 0.43&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model</guid>
+      <pubDate>Fri, 04 Dec 2026 15:30:06 +0000</pubDate>
     </item>
     <item>
       <title>My AI shopping agent failed me on Black Friday</title>
@@ -108,11 +108,11 @@
       <pubDate>Thu, 03 Dec 2026 05:06:41 +0000</pubDate>
     </item>
     <item>
-      <title>The head of Zocdoc is preparing for a world without websites</title>
-      <link>https://www.theverge.com/podcast/1047236/zocdoc-ceo-oliver-kharraz-healthcare-ai-agents-doctors-medical-web-apps</link>
-      <description>&lt;p&gt;AI | The Verge · score 0.35&lt;/p&gt;&lt;p&gt;Today, I’m talking with Dr. Oliver Kharraz, CEO of Zocdoc, the app that lets you book healthcare appointments. I last talked to Oliver a little over a year ago, and he told me back then he wasn’t worried about AI agents disrupting Zocdoc by booking directly with doctors and clinics. I’ve referenced that conversation a […]&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://www.theverge.com/podcast/1047236/zocdoc-ceo-oliver-kharraz-healthcare-ai-agents-doctors-medical-web-apps</guid>
-      <pubDate>Thu, 03 Dec 2026 15:00:00 +0000</pubDate>
+      <title>November sponsors-only newsletter</title>
+      <link>https://simonwillison.net/2026/Dec/4/november/</link>
+      <description>&lt;p&gt;Simon Willison&amp;#x27;s Weblog · score 0.34&lt;/p&gt;&lt;p&gt;I just sent the November edition of my sponsors-only monthly newsletter . If you are a sponsor (or start a sponsorship now) you can access it here . This month: LLM inflection points at AIE Code Summit Engineering impact of LLMs on Lenny&amp;#x27;s Podcast My month of Claude Fable 5.2 External sandboxing for coding agents Claude helped solve the Riemann hypothesis Model releases in November My October newsletter can now be seen here , as a preview of what you&amp;#x27;ll get. Pay $10/month to stay a month ahead of the free copy! Tags: newsletter&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/4/november/</guid>
+      <pubDate>Fri, 04 Dec 2026 18:48:52 +0000</pubDate>
     </item>
   </channel>
 </rss>
