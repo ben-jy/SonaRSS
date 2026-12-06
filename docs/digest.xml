@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Sat, 05 Dec 2026 05:26:50 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 05:27:15 +0000</lastBuildDate>
     <item>
       <title>Google has a new game-making tool for ‘co-creation’ with AI</title>
       <link>https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming</link>
@@ -17,25 +17,18 @@
       <pubDate>Thu, 03 Dec 2026 18:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>OpenAI and Anthropic found ‘weaknesses’ in internet cryptography</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography</link>
+      <description>&lt;p&gt;AI | The Verge · score 0.51&lt;/p&gt;&lt;p&gt;OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the &amp;quot;frontier SI companies&amp;quot; referred to […]&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography</guid>
+      <pubDate>Sat, 05 Dec 2026 19:49:32 +0000</pubDate>
+    </item>
+    <item>
       <title>Molmo 3: Bringing 3D understanding and grounding to an open vision-language model</title>
       <link>https://huggingface.co/blog/allenai/molmo3</link>
       <description>&lt;p&gt;Hugging Face - Blog · score 0.50&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
       <guid isPermaLink="true">https://huggingface.co/blog/allenai/molmo3</guid>
       <pubDate>Thu, 03 Dec 2026 15:55:32 +0000</pubDate>
-    </item>
-    <item>
-      <title>SonoMeasure: Beyond Visual Recognition Toward Quantitative Ultrasound Understanding</title>
-      <link>https://arxiv.org/abs/2612.04991v1</link>
-      <description>&lt;p&gt;arXiv Query: search_query=all:ultrasound AND all:segmentation&amp;amp;id_list=&amp;amp;start=0&amp;amp;… · score 0.50&lt;/p&gt;&lt;p&gt;Vision-language models (VLMs) have shown promising performance in ultrasound understanding, yet existing benchmarks primarily assess categorical recognition and reasoning, leaving their quantitative measurement capabilities largely unexplored. We introduce SonoMeasure, a benchmark comprising 33,577 ultrasound images from 22 public datasets and 140,552 continuous question-answer pairs. SonoMeasure evaluates two complementary task families: radiomic-style lesion quantification, covering geometric and regional intensity-based features, and anatomical biometry across diverse clinical applications…&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.04991v1</guid>
-      <pubDate>Thu, 03 Dec 2026 04:57:37 +0000</pubDate>
-    </item>
-    <item>
-      <title>LinkedIn still has a ton of AI posts</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase</link>
-      <description>&lt;p&gt;AI | The Verge · score 0.50&lt;/p&gt;&lt;p&gt;The AI content detection company GPTZero says its results show the percentage of LinkedIn posts it detected as written entirely with AI jumped from about 30 percent in March to 42 percent in July, reports Bloomberg. That&amp;#x27;s despite a policy announced in May to limit the visibility of AI slop posts, comments, and responses on […]&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase</guid>
-      <pubDate>Thu, 03 Dec 2026 17:30:05 +0000</pubDate>
     </item>
     <item>
       <title>Silicon Valley, is this your king?</title>
@@ -52,6 +45,20 @@
       <pubDate>Thu, 03 Dec 2026 08:30:50 +0000</pubDate>
     </item>
     <item>
+      <title>How to train your robot, with Odyssey CEO Oliver Cameron</title>
+      <link>https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation</link>
+      <description>&lt;p&gt;AI | The Verge · score 0.47&lt;/p&gt;&lt;p&gt;We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on self-driving […]&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation</guid>
+      <pubDate>Sat, 05 Dec 2026 15:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>datasette-llm 0.2a0</title>
+      <link>https://simonwillison.net/2026/Dec/5/datasette-llm/</link>
+      <description>&lt;p&gt;Simon Willison&amp;#x27;s Weblog · score 0.45&lt;/p&gt;&lt;p&gt;Release: datasette-llm 0.2a0 Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM . datasette-llm now adds a datasette llm sub-command to Datasette which makes all of the standard LLM commands available. This means that you can configure an API key like this: datasette llm keys set openai # Paste key here Previously you needed to use LLM directly, but if you had installed Datasette using Homebrew or uv tool install datasette followed by the plugin then LLM would not be on your $PATH . Tags: llm , datasette , generative-ai , datasette-agent , ai ,…&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/5/datasette-llm/</guid>
+      <pubDate>Sat, 05 Dec 2026 23:12:52 +0000</pubDate>
+    </item>
+    <item>
       <title>OpenAI slapped with a human rights complaint over its climate pollution</title>
       <link>https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate</link>
       <description>&lt;p&gt;AI | The Verge · score 0.45&lt;/p&gt;&lt;p&gt;OpenAI is failing to prevent &amp;quot;human rights harms&amp;quot; brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges. The complaint makes the case that OpenAI is &amp;quot;failing to take adequate action to prevent or mitigate the human rights harms to […]&lt;/p&gt;</description>
@@ -64,20 +71,6 @@
       <description>&lt;p&gt;Hugging Face - Blog · score 0.43&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
       <guid isPermaLink="true">https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model</guid>
       <pubDate>Fri, 04 Dec 2026 15:30:06 +0000</pubDate>
-    </item>
-    <item>
-      <title>My AI shopping agent failed me on Black Friday</title>
-      <link>https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test</link>
-      <description>&lt;p&gt;AI | The Verge · score 0.42&lt;/p&gt;&lt;p&gt;Leading up to the holiday shopping season, tech companies have introduced consumer-facing bots that can read a person&amp;#x27;s email, browse the web, and supposedly make purchases on their behalf. The promise is that AI could search for items, go through the checkout process on retailers&amp;#x27; sites, and autonomously complete purchases once a human user approves […]&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test</guid>
-      <pubDate>Thu, 03 Dec 2026 17:42:52 +0000</pubDate>
-    </item>
-    <item>
-      <title>Amazon bans AI toys that taught kids about bondage and finding knives</title>
-      <link>https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns</link>
-      <description>&lt;p&gt;AI | The Verge · score 0.42&lt;/p&gt;&lt;p&gt;Amazon is cracking down on the sale of AI-enabled toys after researchers found that several examples didn&amp;#x27;t have appropriate guardrails for interacting with children. The retail giant says sellers of AI toys will now be required to proactively obtain its approval before listing the products, and the US PIRG Education Fund reports that Amazon is […]&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns</guid>
-      <pubDate>Thu, 03 Dec 2026 16:24:27 +0000</pubDate>
     </item>
     <item>
       <title>Welcome Qwen 4: Cutting-edge intelligence on-device</title>
@@ -94,6 +87,13 @@
       <pubDate>Thu, 03 Dec 2026 22:59:14 +0000</pubDate>
     </item>
     <item>
+      <title>Quoting Joint statement from OpenAI and Anthropic</title>
+      <link>https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/</link>
+      <description>&lt;p&gt;Simon Willison&amp;#x27;s Weblog · score 0.36&lt;/p&gt;&lt;p&gt;In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public. [...] We strongly support the government’s call⁠ to speed up the move to post-quantum cryptography—the new standards rely on different math principles that do not share the same weaknesses. These weaknesses are also unrelated to Anthropic’s rec…&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/</guid>
+      <pubDate>Sat, 05 Dec 2026 18:13:53 +0000</pubDate>
+    </item>
+    <item>
       <title>ICE: One Input Corrector for Many Frozen Models Across Unseen Domains</title>
       <link>https://arxiv.org/abs/2612.05649v1</link>
       <description>&lt;p&gt;arXiv Query: search_query=all:ultrasound AND all:segmentation&amp;amp;id_list=&amp;amp;start=0&amp;amp;… · score 0.36&lt;/p&gt;&lt;p&gt;Segmentation models often degrade under imaging shifts in unseen domains, yet requiring each predictor to absorb these shifts through its own parameters or internal representations ties robustness to individual weights. Rather than adapting every deployed model separately, decoupling imaging-shift adaptation into the shared input space allows multiple frozen experts to reuse one structure-preserving correction without overfitting to a single architecture. We introduce ICE, an Input Corrector for frozEn segmenters trained on source-domain data with feedback from a small set of heterogeneous fr…&lt;/p&gt;</description>
@@ -101,18 +101,18 @@
       <pubDate>Thu, 03 Dec 2026 13:11:11 +0000</pubDate>
     </item>
     <item>
-      <title>Quoting Matthew Prince</title>
-      <link>https://simonwillison.net/2026/Dec/3/matthew-prince/</link>
-      <description>&lt;p&gt;Simon Willison&amp;#x27;s Weblog · score 0.36&lt;/p&gt;&lt;p&gt;Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it’s a big deal. No, we can’t give you all the details yet. But it is urgent to move encrypted systems to post-quantum (maybe more appropriately called post-AI) standards. — Matthew Prince , Cloudflare CEO, on the Joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition to post-quantum cryptography Tags: apple , anthropic , encryption , openai , oracle , microsoft , security , google , ai-security-research , amazon , cloudflare&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/3/matthew-prince/</guid>
-      <pubDate>Thu, 03 Dec 2026 05:06:41 +0000</pubDate>
-    </item>
-    <item>
       <title>November sponsors-only newsletter</title>
       <link>https://simonwillison.net/2026/Dec/4/november/</link>
       <description>&lt;p&gt;Simon Willison&amp;#x27;s Weblog · score 0.34&lt;/p&gt;&lt;p&gt;I just sent the November edition of my sponsors-only monthly newsletter . If you are a sponsor (or start a sponsorship now) you can access it here . This month: LLM inflection points at AIE Code Summit Engineering impact of LLMs on Lenny&amp;#x27;s Podcast My month of Claude Fable 5.2 External sandboxing for coding agents Claude helped solve the Riemann hypothesis Model releases in November My October newsletter can now be seen here , as a preview of what you&amp;#x27;ll get. Pay $10/month to stay a month ahead of the free copy! Tags: newsletter&lt;/p&gt;</description>
       <guid isPermaLink="true">https://simonwillison.net/2026/Dec/4/november/</guid>
       <pubDate>Fri, 04 Dec 2026 18:48:52 +0000</pubDate>
+    </item>
+    <item>
+      <title>Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)</title>
+      <link>https://simonwillison.net/2026/Dec/5/datasette-agent/</link>
+      <description>&lt;p&gt;Simon Willison&amp;#x27;s Weblog · score 0.33&lt;/p&gt;&lt;p&gt;Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4) A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite database. This demo also shows Datasette Agent&amp;#x27;s integration with Datasette Charts , including asking the agent to add annotations to a chart to explain a gap in the visualized data. I recorded the video using the agent.datasette.io preview instance, which you can sign in to with GitHub (authentication is there purely to discourage abuse) to try out Datasette Agent yourself. I&amp;#x27;ve…&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/5/datasette-agent/</guid>
+      <pubDate>Sat, 05 Dec 2026 23:57:34 +0000</pubDate>
     </item>
   </channel>
 </rss>
