@@ -8,14 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Sun, 06 Dec 2026 05:27:15 +0000</lastBuildDate>
-    <item>
-      <title>Google has a new game-making tool for ‘co-creation’ with AI</title>
-      <link>https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming</link>
-      <description>&lt;p&gt;AI | The Verge · score 0.53&lt;/p&gt;&lt;p&gt;Google is announcing a new experimental AI game-making tool called Pillowfort that&amp;#x27;s designed for &amp;quot;co-creation with AI,&amp;quot; according to a blog post. Pillowfort powered by the Gemini 4 model family, and lets people build, iterate on, and publish 2D and 3D games. Google says that studios including Ustwo (which is separate from Monument Valley developer […]&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming</guid>
-      <pubDate>Thu, 03 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Mon, 07 Dec 2026 05:31:15 +0000</lastBuildDate>
     <item>
       <title>OpenAI and Anthropic found ‘weaknesses’ in internet cryptography</title>
       <link>https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography</link>
@@ -24,25 +17,11 @@
       <pubDate>Sat, 05 Dec 2026 19:49:32 +0000</pubDate>
     </item>
     <item>
-      <title>Molmo 3: Bringing 3D understanding and grounding to an open vision-language model</title>
-      <link>https://huggingface.co/blog/allenai/molmo3</link>
-      <description>&lt;p&gt;Hugging Face - Blog · score 0.50&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://huggingface.co/blog/allenai/molmo3</guid>
-      <pubDate>Thu, 03 Dec 2026 15:55:32 +0000</pubDate>
-    </item>
-    <item>
-      <title>Silicon Valley, is this your king?</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress</link>
-      <description>&lt;p&gt;AI | The Verge · score 0.48&lt;/p&gt;&lt;p&gt;You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn&amp;#x27;t possibly do without him, that he was ferociously competent and had negotiated supply chain deals no one else possibly could. And what I saw in the Senate Banking […]&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress</guid>
-      <pubDate>Thu, 03 Dec 2026 23:15:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>GMPP: Geometry-Aware Multi-Prototype Prompting for Training-Free Cross-Domain One-Shot Medical Image Segmentation</title>
-      <link>https://arxiv.org/abs/2612.05237v1</link>
-      <description>&lt;p&gt;arXiv Query: search_query=all:&amp;quot;foundation model&amp;quot; AND all:medical AND all:segmen… · score 0.47&lt;/p&gt;&lt;p&gt;Cross-domain one-shot medical image segmentation aims to delineate anatomical structures in unseen target domains using one annotated support example. Existing methods commonly require medical source-domain training, whereas training-free approaches must overcome the natural-to-medical gap of foundation models, which can impair support representations and prompt selection. We propose Geometry-Aware Multi-Prototype Prompting (GMPP), integrating frozen DINOv2 and Segment Anything Model (SAM). GMPP fuses intermediate DINOv2 layers for transferable structural features. Adaptive regional prototype…&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.05237v1</guid>
-      <pubDate>Thu, 03 Dec 2026 08:30:50 +0000</pubDate>
+      <title>Apple could build an App Store for AI agents</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store</link>
+      <description>&lt;p&gt;AI | The Verge · score 0.50&lt;/p&gt;&lt;p&gt;We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from Bloomberg&amp;#x27;s Mark Gurman suggests the company might go further, essentially bundling […]&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store</guid>
+      <pubDate>Sun, 06 Dec 2026 19:11:59 +0000</pubDate>
     </item>
     <item>
       <title>How to train your robot, with Odyssey CEO Oliver Cameron</title>
@@ -59,32 +38,11 @@
       <pubDate>Sat, 05 Dec 2026 23:12:52 +0000</pubDate>
     </item>
     <item>
-      <title>OpenAI slapped with a human rights complaint over its climate pollution</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate</link>
-      <description>&lt;p&gt;AI | The Verge · score 0.45&lt;/p&gt;&lt;p&gt;OpenAI is failing to prevent &amp;quot;human rights harms&amp;quot; brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges. The complaint makes the case that OpenAI is &amp;quot;failing to take adequate action to prevent or mitigate the human rights harms to […]&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate</guid>
-      <pubDate>Thu, 03 Dec 2026 20:22:46 +0000</pubDate>
-    </item>
-    <item>
       <title>Ash: a leading Physical AI model built for the edge</title>
       <link>https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model</link>
       <description>&lt;p&gt;Hugging Face - Blog · score 0.43&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
       <guid isPermaLink="true">https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model</guid>
       <pubDate>Fri, 04 Dec 2026 15:30:06 +0000</pubDate>
-    </item>
-    <item>
-      <title>Welcome Qwen 4: Cutting-edge intelligence on-device</title>
-      <link>https://huggingface.co/blog/qwen4</link>
-      <description>&lt;p&gt;Hugging Face - Blog · score 0.40&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://huggingface.co/blog/qwen4</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Rumors of the encryption AI apocalypse keep coming</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors</link>
-      <description>&lt;p&gt;AI | The Verge · score 0.39&lt;/p&gt;&lt;p&gt;The warnings have become dire. &amp;quot;Do not ignore this. Do not underestimate it,&amp;quot; Cloudflare CEO Matthew Prince wrote on X. &amp;quot;hearing … it&amp;#x27;s probably over for [Bitcoin],&amp;quot; read a popular X post. More advanced encryption standards are needed &amp;quot;as soon as possible,&amp;quot; declared a group of some of the world&amp;#x27;s most powerful tech companies. Rumors […]&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors</guid>
-      <pubDate>Thu, 03 Dec 2026 22:59:14 +0000</pubDate>
     </item>
     <item>
       <title>Quoting Joint statement from OpenAI and Anthropic</title>
@@ -94,13 +52,6 @@
       <pubDate>Sat, 05 Dec 2026 18:13:53 +0000</pubDate>
     </item>
     <item>
-      <title>ICE: One Input Corrector for Many Frozen Models Across Unseen Domains</title>
-      <link>https://arxiv.org/abs/2612.05649v1</link>
-      <description>&lt;p&gt;arXiv Query: search_query=all:ultrasound AND all:segmentation&amp;amp;id_list=&amp;amp;start=0&amp;amp;… · score 0.36&lt;/p&gt;&lt;p&gt;Segmentation models often degrade under imaging shifts in unseen domains, yet requiring each predictor to absorb these shifts through its own parameters or internal representations ties robustness to individual weights. Rather than adapting every deployed model separately, decoupling imaging-shift adaptation into the shared input space allows multiple frozen experts to reuse one structure-preserving correction without overfitting to a single architecture. We introduce ICE, an Input Corrector for frozEn segmenters trained on source-domain data with feedback from a small set of heterogeneous fr…&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.05649v1</guid>
-      <pubDate>Thu, 03 Dec 2026 13:11:11 +0000</pubDate>
-    </item>
-    <item>
       <title>November sponsors-only newsletter</title>
       <link>https://simonwillison.net/2026/Dec/4/november/</link>
       <description>&lt;p&gt;Simon Willison&amp;#x27;s Weblog · score 0.34&lt;/p&gt;&lt;p&gt;I just sent the November edition of my sponsors-only monthly newsletter . If you are a sponsor (or start a sponsorship now) you can access it here . This month: LLM inflection points at AIE Code Summit Engineering impact of LLMs on Lenny&amp;#x27;s Podcast My month of Claude Fable 5.2 External sandboxing for coding agents Claude helped solve the Riemann hypothesis Model releases in November My October newsletter can now be seen here , as a preview of what you&amp;#x27;ll get. Pay $10/month to stay a month ahead of the free copy! Tags: newsletter&lt;/p&gt;</description>
@@ -108,11 +59,32 @@
       <pubDate>Fri, 04 Dec 2026 18:48:52 +0000</pubDate>
     </item>
     <item>
-      <title>Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)</title>
+      <title>Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)</title>
       <link>https://simonwillison.net/2026/Dec/5/datasette-agent/</link>
-      <description>&lt;p&gt;Simon Willison&amp;#x27;s Weblog · score 0.33&lt;/p&gt;&lt;p&gt;Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4) A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite database. This demo also shows Datasette Agent&amp;#x27;s integration with Datasette Charts , including asking the agent to add annotations to a chart to explain a gap in the visualized data. I recorded the video using the agent.datasette.io preview instance, which you can sign in to with GitHub (authentication is there purely to discourage abuse) to try out Datasette Agent yourself. I&amp;#x27;ve…&lt;/p&gt;</description>
+      <description>&lt;p&gt;Simon Willison&amp;#x27;s Weblog · score 0.33&lt;/p&gt;&lt;p&gt;Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5) A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite database. This demo also shows Datasette Agent&amp;#x27;s integration with Datasette Charts , including asking the agent to add annotations to a chart to explain a gap in the visualized data. I recorded the video using the agent.datasette.io preview instance, which you can sign in to with GitHub (authentication is there purely to discourage abuse) to try out Datasette Agent yourself. I&amp;#x27;ve…&lt;/p&gt;</description>
       <guid isPermaLink="true">https://simonwillison.net/2026/Dec/5/datasette-agent/</guid>
       <pubDate>Sat, 05 Dec 2026 23:57:34 +0000</pubDate>
+    </item>
+    <item>
+      <title>AI video can now reframe reality, making it harder than ever to tell what’s real</title>
+      <link>https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat</link>
+      <description>&lt;p&gt;AI | The Verge · score 0.32&lt;/p&gt;&lt;p&gt;AI-generated video isn&amp;#x27;t real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles? In 2026, that&amp;#x27;s not a hypothetical idea. The latest video tools can use actual footage shot in the real world to anchor the video they create, […]&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat</guid>
+      <pubDate>Fri, 04 Dec 2026 12:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Quoting Lawrence Lessig</title>
+      <link>https://simonwillison.net/2026/Dec/5/lawrence-lessig/</link>
+      <description>&lt;p&gt;Simon Willison&amp;#x27;s Weblog · score 0.31&lt;/p&gt;&lt;p&gt;The point is that we live in a society where all sorts of important people constantly use others to do their writing and speaking and preparation for speaking. All of us have adapted to that reality by ignoring the fact that the writing is not done exclusively by the person said to have written the work. All of us understand these important people have other people working for them. So why don’t ordinary people get the same privilege? [...] Or at least if we are, as a culture, going to start shaming ordinary people for using AI, then let’s at least be consistent. If the relatively powerless a…&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/5/lawrence-lessig/</guid>
+      <pubDate>Sat, 05 Dec 2026 06:14:18 +0000</pubDate>
+    </item>
+    <item>
+      <title>Talk Python: Hello Python 3.15, now we can use 3.11</title>
+      <link>https://simonwillison.net/2026/Dec/4/talk-python/</link>
+      <description>&lt;p&gt;Simon Willison&amp;#x27;s Weblog · score 0.31&lt;/p&gt;&lt;p&gt;Talk Python: Hello Python 3.15, now we can use 3.11 I&amp;#x27;m the guest on the latest episode of the Talk Python podcast with Michael Kennedy. We talked about a bunch of different topics - Datasette Lite and Datasette Agent , my post about why Python 3.15 means I can start using Python 3.11 , and plenty of other fun tangents. I got a plug in for the PSF annual fundraiser and the Call for Proposals for PyCon US 2027 (deadline is December 19th) at the end as well. Tags: python , datasette , datasette-lite , psf , podcast-appearances , datasette-agent&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/4/talk-python/</guid>
+      <pubDate>Fri, 04 Dec 2026 23:54:46 +0000</pubDate>
     </item>
   </channel>
 </rss>
