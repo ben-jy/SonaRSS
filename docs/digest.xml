@@ -8,7 +8,28 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 07 Dec 2026 05:31:15 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 05:28:22 +0000</lastBuildDate>
+    <item>
+      <title>Foundation Model Challenge for Ultrasound Image Analysis</title>
+      <link>https://arxiv.org/abs/2612.08724v1</link>
+      <description>&lt;p&gt;arXiv Query: search_query=all:ultrasound AND all:segmentation&amp;amp;id_list=&amp;amp;start=0&amp;amp;… · score 0.67&lt;/p&gt;&lt;p&gt;Existing ultrasound artificial intelligence (AI) methods are typically organ- or task-specific, limiting generalizability across clinical settings. To advance generalist ultrasound AI, the Foundation Model Challenge for Ultrasound Image Analysis (FM-ULTRASOUND) was organized in conjunction with the IEEE International Symposium on Biomedical Imaging (ISBI). The benchmark comprises 68,988 internal images covering over 30 anatomical and pathological targets and 117 independent external test images. It defines 27 subtasks across segmentation (n = 12), classification (n = 9), detection (n = 3), an…&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.08724v1</guid>
+      <pubDate>Sat, 05 Dec 2026 09:25:04 +0000</pubDate>
+    </item>
+    <item>
+      <title>Nvidia, Microsoft, and OpenAI team up to connect AI agents</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect</link>
+      <description>&lt;p&gt;AI | The Verge · score 0.62&lt;/p&gt;&lt;p&gt;OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by Bloomberg. In an announcement on Monday, the companies commit to adopting new and existing &amp;quot;Interoperable Context&amp;quot; standards that will allow them to share skills, plugins, and instructions between different AI agents: Moving forward, […]&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect</guid>
+      <pubDate>Mon, 07 Dec 2026 18:26:12 +0000</pubDate>
+    </item>
+    <item>
+      <title>The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)</title>
+      <link>https://simonwillison.net/2026/Dec/7/llm/</link>
+      <description>&lt;p&gt;Simon Willison&amp;#x27;s Weblog · score 0.52&lt;/p&gt;&lt;p&gt;The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7) I&amp;#x27;ve expanded the scope of my advent calendar series to include other projects in the wider Datasette ecosystem, so today&amp;#x27;s video is about LLM . I demonstrate the two biggest features to land in LLM this year, both from LLM 0.32 in August . The first is reasoning support: LLM can now display reasoning tokens from models as grey text on standard error, and those get logged and made available via the Python API as well. The second is the llm openai endpoint command, which can be. used to r…&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/7/llm/</guid>
+      <pubDate>Mon, 07 Dec 2026 23:57:32 +0000</pubDate>
+    </item>
     <item>
       <title>OpenAI and Anthropic found ‘weaknesses’ in internet cryptography</title>
       <link>https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography</link>
@@ -22,6 +43,27 @@
       <description>&lt;p&gt;AI | The Verge · score 0.50&lt;/p&gt;&lt;p&gt;We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from Bloomberg&amp;#x27;s Mark Gurman suggests the company might go further, essentially bundling […]&lt;/p&gt;</description>
       <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store</guid>
       <pubDate>Sun, 06 Dec 2026 19:11:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>Interpretable Candidate Ranking for Label-Efficient Carotid Ultrasound Annotation Assistance</title>
+      <link>https://arxiv.org/abs/2612.08596v1</link>
+      <description>&lt;p&gt;arXiv Query: search_query=all:ultrasound AND all:segmentation&amp;amp;id_list=&amp;amp;start=0&amp;amp;… · score 0.50&lt;/p&gt;&lt;p&gt;Dense pixel-wise annotation remains a major bottleneck for supervised segmentation in biomedical imaging, particularly when only a small densely labeled dataset is available. This study presents an interpretable candidate-ranking framework for label-efficient carotid ultrasound annotation assistance. Candidate masks are generated automatically using threshold-based and ellipse-grid procedures and are represented by image-appearance, boundary-support, geometric, context/consistency, and candidate-generation source descriptors. Candidates are then ordered using rule-based scoring or learned ran…&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.08596v1</guid>
+      <pubDate>Sat, 05 Dec 2026 05:48:40 +0000</pubDate>
+    </item>
+    <item>
+      <title>Welcome to the age of AI paranoia</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia</link>
+      <description>&lt;p&gt;AI | The Verge · score 0.47&lt;/p&gt;&lt;p&gt;Hollywood has increasingly embraced AI, but many people have made it clear that they won&amp;#x27;t support entertainment that in any way uses machine-generated assets, which is probably why many studios aren&amp;#x27;t open about when they use the technology. But that opaqueness is feeding into a culture of paranoia where people are seeing AI that isn&amp;#x27;t […]&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia</guid>
+      <pubDate>Mon, 07 Dec 2026 12:30:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>RSI's human factors</title>
+      <link>https://www.interconnects.ai/p/rsis-human-factors</link>
+      <description>&lt;p&gt;Interconnects AI · score 0.47&lt;/p&gt;&lt;p&gt;How human emotions, organizations, and contributions are under-appreciated by the AI industry.&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://www.interconnects.ai/p/rsis-human-factors</guid>
+      <pubDate>Mon, 07 Dec 2026 22:01:39 +0000</pubDate>
     </item>
     <item>
       <title>How to train your robot, with Odyssey CEO Oliver Cameron</title>
@@ -38,11 +80,18 @@
       <pubDate>Sat, 05 Dec 2026 23:12:52 +0000</pubDate>
     </item>
     <item>
-      <title>Ash: a leading Physical AI model built for the edge</title>
-      <link>https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model</link>
-      <description>&lt;p&gt;Hugging Face - Blog · score 0.43&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model</guid>
-      <pubDate>Fri, 04 Dec 2026 15:30:06 +0000</pubDate>
+      <title>Pseudo-depth-assisted medical image segmentation via branch-specific and shared expert adaptation</title>
+      <link>https://arxiv.org/abs/2612.09427v1</link>
+      <description>&lt;p&gt;arXiv Query: search_query=all:ultrasound AND all:segmentation&amp;amp;id_list=&amp;amp;start=0&amp;amp;… · score 0.43&lt;/p&gt;&lt;p&gt;Variations in lesion size and shape, together with poorly defined boundaries, complicate medical image segmentation. We propose a framework that processes each original image and its offline-generated pseudo-depth map in separate branches with a shared, frozen DINOv2 encoder. Image-level sparse routing selects from branch-specific multilayer perceptron experts and shared spatial experts with parallel paths for residual feature adaptation. At each scale, spectral correlations determine the channel weights for bidirectional feature fusion. A U-shaped decoder generates the segmentation output. W…&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.09427v1</guid>
+      <pubDate>Sun, 06 Dec 2026 05:58:12 +0000</pubDate>
+    </item>
+    <item>
+      <title>datasette-llm 0.3a0</title>
+      <link>https://simonwillison.net/2026/Dec/7/datasette-llm-2/</link>
+      <description>&lt;p&gt;Simon Willison&amp;#x27;s Weblog · score 0.41&lt;/p&gt;&lt;p&gt;Release: datasette-llm 0.3a0 Users with the new manage-llm-models permission can choose the default model for each purpose, and which models are allowed or blocked, at /-/llm . Settings in datasette.yaml take priority. Changes are stored in Datasette&amp;#x27;s internal database, and the page shows a history of who changed what. #14 Today&amp;#x27;s advent calendar video includes a demo of this feature at 4m26s . It looks like this: Tags: llm , datasette&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/7/datasette-llm-2/</guid>
+      <pubDate>Mon, 07 Dec 2026 07:03:41 +0000</pubDate>
     </item>
     <item>
       <title>Quoting Joint statement from OpenAI and Anthropic</title>
@@ -52,13 +101,6 @@
       <pubDate>Sat, 05 Dec 2026 18:13:53 +0000</pubDate>
     </item>
     <item>
-      <title>November sponsors-only newsletter</title>
-      <link>https://simonwillison.net/2026/Dec/4/november/</link>
-      <description>&lt;p&gt;Simon Willison&amp;#x27;s Weblog · score 0.34&lt;/p&gt;&lt;p&gt;I just sent the November edition of my sponsors-only monthly newsletter . If you are a sponsor (or start a sponsorship now) you can access it here . This month: LLM inflection points at AIE Code Summit Engineering impact of LLMs on Lenny&amp;#x27;s Podcast My month of Claude Fable 5.2 External sandboxing for coding agents Claude helped solve the Riemann hypothesis Model releases in November My October newsletter can now be seen here , as a preview of what you&amp;#x27;ll get. Pay $10/month to stay a month ahead of the free copy! Tags: newsletter&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/4/november/</guid>
-      <pubDate>Fri, 04 Dec 2026 18:48:52 +0000</pubDate>
-    </item>
-    <item>
       <title>Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)</title>
       <link>https://simonwillison.net/2026/Dec/5/datasette-agent/</link>
       <description>&lt;p&gt;Simon Willison&amp;#x27;s Weblog · score 0.33&lt;/p&gt;&lt;p&gt;Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5) A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite database. This demo also shows Datasette Agent&amp;#x27;s integration with Datasette Charts , including asking the agent to add annotations to a chart to explain a gap in the visualized data. I recorded the video using the agent.datasette.io preview instance, which you can sign in to with GitHub (authentication is there purely to discourage abuse) to try out Datasette Agent yourself. I&amp;#x27;ve…&lt;/p&gt;</description>
@@ -66,25 +108,11 @@
       <pubDate>Sat, 05 Dec 2026 23:57:34 +0000</pubDate>
     </item>
     <item>
-      <title>AI video can now reframe reality, making it harder than ever to tell what’s real</title>
-      <link>https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat</link>
-      <description>&lt;p&gt;AI | The Verge · score 0.32&lt;/p&gt;&lt;p&gt;AI-generated video isn&amp;#x27;t real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles? In 2026, that&amp;#x27;s not a hypothetical idea. The latest video tools can use actual footage shot in the real world to anchor the video they create, […]&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat</guid>
-      <pubDate>Fri, 04 Dec 2026 12:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>Quoting Lawrence Lessig</title>
       <link>https://simonwillison.net/2026/Dec/5/lawrence-lessig/</link>
       <description>&lt;p&gt;Simon Willison&amp;#x27;s Weblog · score 0.31&lt;/p&gt;&lt;p&gt;The point is that we live in a society where all sorts of important people constantly use others to do their writing and speaking and preparation for speaking. All of us have adapted to that reality by ignoring the fact that the writing is not done exclusively by the person said to have written the work. All of us understand these important people have other people working for them. So why don’t ordinary people get the same privilege? [...] Or at least if we are, as a culture, going to start shaming ordinary people for using AI, then let’s at least be consistent. If the relatively powerless a…&lt;/p&gt;</description>
       <guid isPermaLink="true">https://simonwillison.net/2026/Dec/5/lawrence-lessig/</guid>
       <pubDate>Sat, 05 Dec 2026 06:14:18 +0000</pubDate>
-    </item>
-    <item>
-      <title>Talk Python: Hello Python 3.15, now we can use 3.11</title>
-      <link>https://simonwillison.net/2026/Dec/4/talk-python/</link>
-      <description>&lt;p&gt;Simon Willison&amp;#x27;s Weblog · score 0.31&lt;/p&gt;&lt;p&gt;Talk Python: Hello Python 3.15, now we can use 3.11 I&amp;#x27;m the guest on the latest episode of the Talk Python podcast with Michael Kennedy. We talked about a bunch of different topics - Datasette Lite and Datasette Agent , my post about why Python 3.15 means I can start using Python 3.11 , and plenty of other fun tangents. I got a plug in for the PSF annual fundraiser and the Call for Proposals for PyCon US 2027 (deadline is December 19th) at the end as well. Tags: python , datasette , datasette-lite , psf , podcast-appearances , datasette-agent&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/4/talk-python/</guid>
-      <pubDate>Fri, 04 Dec 2026 23:54:46 +0000</pubDate>
     </item>
   </channel>
 </rss>
