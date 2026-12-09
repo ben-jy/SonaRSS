@@ -8,14 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 05:28:22 +0000</lastBuildDate>
-    <item>
-      <title>Foundation Model Challenge for Ultrasound Image Analysis</title>
-      <link>https://arxiv.org/abs/2612.08724v1</link>
-      <description>&lt;p&gt;arXiv Query: search_query=all:ultrasound AND all:segmentation&amp;amp;id_list=&amp;amp;start=0&amp;amp;… · score 0.67&lt;/p&gt;&lt;p&gt;Existing ultrasound artificial intelligence (AI) methods are typically organ- or task-specific, limiting generalizability across clinical settings. To advance generalist ultrasound AI, the Foundation Model Challenge for Ultrasound Image Analysis (FM-ULTRASOUND) was organized in conjunction with the IEEE International Symposium on Biomedical Imaging (ISBI). The benchmark comprises 68,988 internal images covering over 30 anatomical and pathological targets and 117 independent external test images. It defines 27 subtasks across segmentation (n = 12), classification (n = 9), detection (n = 3), an…&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.08724v1</guid>
-      <pubDate>Sat, 05 Dec 2026 09:25:04 +0000</pubDate>
-    </item>
+    <lastBuildDate>Wed, 09 Dec 2026 05:32:45 +0000</lastBuildDate>
     <item>
       <title>Nvidia, Microsoft, and OpenAI team up to connect AI agents</title>
       <link>https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect</link>
@@ -31,25 +24,11 @@
       <pubDate>Mon, 07 Dec 2026 23:57:32 +0000</pubDate>
     </item>
     <item>
-      <title>OpenAI and Anthropic found ‘weaknesses’ in internet cryptography</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography</link>
-      <description>&lt;p&gt;AI | The Verge · score 0.51&lt;/p&gt;&lt;p&gt;OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the &amp;quot;frontier SI companies&amp;quot; referred to […]&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography</guid>
-      <pubDate>Sat, 05 Dec 2026 19:49:32 +0000</pubDate>
-    </item>
-    <item>
-      <title>Apple could build an App Store for AI agents</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store</link>
-      <description>&lt;p&gt;AI | The Verge · score 0.50&lt;/p&gt;&lt;p&gt;We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from Bloomberg&amp;#x27;s Mark Gurman suggests the company might go further, essentially bundling […]&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store</guid>
-      <pubDate>Sun, 06 Dec 2026 19:11:59 +0000</pubDate>
-    </item>
-    <item>
-      <title>Interpretable Candidate Ranking for Label-Efficient Carotid Ultrasound Annotation Assistance</title>
-      <link>https://arxiv.org/abs/2612.08596v1</link>
-      <description>&lt;p&gt;arXiv Query: search_query=all:ultrasound AND all:segmentation&amp;amp;id_list=&amp;amp;start=0&amp;amp;… · score 0.50&lt;/p&gt;&lt;p&gt;Dense pixel-wise annotation remains a major bottleneck for supervised segmentation in biomedical imaging, particularly when only a small densely labeled dataset is available. This study presents an interpretable candidate-ranking framework for label-efficient carotid ultrasound annotation assistance. Candidate masks are generated automatically using threshold-based and ellipse-grid procedures and are represented by image-appearance, boundary-support, geometric, context/consistency, and candidate-generation source descriptors. Candidates are then ordered using rule-based scoring or learned ran…&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.08596v1</guid>
-      <pubDate>Sat, 05 Dec 2026 05:48:40 +0000</pubDate>
+      <title>MICS-Bench: A Benchmark of Foundation Models for Medical In-Context Segmentation</title>
+      <link>https://arxiv.org/abs/2612.13165v1</link>
+      <description>&lt;p&gt;arXiv Query: search_query=all:&amp;quot;foundation model&amp;quot; AND all:medical AND all:segmen… · score 0.52&lt;/p&gt;&lt;p&gt;In-Context Learning (ICL) enables foundation models to adapt to new tasks without parameter updates, yet their capability for medical image segmentation remains underexplored. This work presents MICS-Bench, a comprehensive benchmark and systematic analysis of foundation models for training-free medical in-context segmentation. Using a unified prototype-based support-query framework with frozen visual encoders, we evaluate 19 general-domain, medical-specific, and multimodal models across nine imaging modalities with 38 targets. Experimental results show that ICL ability varies substantially ac…&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.13165v1</guid>
+      <pubDate>Tue, 08 Dec 2026 13:27:26 +0000</pubDate>
     </item>
     <item>
       <title>Welcome to the age of AI paranoia</title>
@@ -66,18 +45,11 @@
       <pubDate>Mon, 07 Dec 2026 22:01:39 +0000</pubDate>
     </item>
     <item>
-      <title>How to train your robot, with Odyssey CEO Oliver Cameron</title>
-      <link>https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation</link>
-      <description>&lt;p&gt;AI | The Verge · score 0.47&lt;/p&gt;&lt;p&gt;We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on self-driving […]&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation</guid>
-      <pubDate>Sat, 05 Dec 2026 15:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>datasette-llm 0.2a0</title>
-      <link>https://simonwillison.net/2026/Dec/5/datasette-llm/</link>
-      <description>&lt;p&gt;Simon Willison&amp;#x27;s Weblog · score 0.45&lt;/p&gt;&lt;p&gt;Release: datasette-llm 0.2a0 Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM . datasette-llm now adds a datasette llm sub-command to Datasette which makes all of the standard LLM commands available. This means that you can configure an API key like this: datasette llm keys set openai # Paste key here Previously you needed to use LLM directly, but if you had installed Datasette using Homebrew or uv tool install datasette followed by the plugin then LLM would not be on your $PATH . Tags: llm , datasette , generative-ai , datasette-agent , ai ,…&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/5/datasette-llm/</guid>
-      <pubDate>Sat, 05 Dec 2026 23:12:52 +0000</pubDate>
+      <title>Canva’s new AI agent can design across its entire platform</title>
+      <link>https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch</link>
+      <description>&lt;p&gt;AI | The Verge · score 0.45&lt;/p&gt;&lt;p&gt;Canva says it is upgrading its platform with a new AI agent that has a deeper understanding of its formats and tools, allowing it to create better designs more efficiently. The AI agent, called Cora, uses Canva&amp;#x27;s creative suite to generate presentations, docs, sheets, websites, social media posts, videos, and more, and it lets you […]&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch</guid>
+      <pubDate>Tue, 08 Dec 2026 18:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Pseudo-depth-assisted medical image segmentation via branch-specific and shared expert adaptation</title>
@@ -87,6 +59,13 @@
       <pubDate>Sun, 06 Dec 2026 05:58:12 +0000</pubDate>
     </item>
     <item>
+      <title>Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it</title>
+      <link>https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety</link>
+      <description>&lt;p&gt;AI | The Verge · score 0.42&lt;/p&gt;&lt;p&gt;Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: &amp;quot;Humanity has lost control, collectively, over the AI we have created.&amp;quot; The response, he said, should be swift legislative action as Congress&amp;#x27; balance of power shifts. Smith said that IT teams across universities, utilities, and every other sector […]&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety</guid>
+      <pubDate>Tue, 08 Dec 2026 18:21:20 +0000</pubDate>
+    </item>
+    <item>
       <title>datasette-llm 0.3a0</title>
       <link>https://simonwillison.net/2026/Dec/7/datasette-llm-2/</link>
       <description>&lt;p&gt;Simon Willison&amp;#x27;s Weblog · score 0.41&lt;/p&gt;&lt;p&gt;Release: datasette-llm 0.3a0 Users with the new manage-llm-models permission can choose the default model for each purpose, and which models are allowed or blocked, at /-/llm . Settings in datasette.yaml take priority. Changes are stored in Datasette&amp;#x27;s internal database, and the page shows a history of who changed what. #14 Today&amp;#x27;s advent calendar video includes a demo of this feature at 4m26s . It looks like this: Tags: llm , datasette&lt;/p&gt;</description>
@@ -94,25 +73,46 @@
       <pubDate>Mon, 07 Dec 2026 07:03:41 +0000</pubDate>
     </item>
     <item>
-      <title>Quoting Joint statement from OpenAI and Anthropic</title>
-      <link>https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/</link>
-      <description>&lt;p&gt;Simon Willison&amp;#x27;s Weblog · score 0.36&lt;/p&gt;&lt;p&gt;In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public. [...] We strongly support the government’s call⁠ to speed up the move to post-quantum cryptography—the new standards rely on different math principles that do not share the same weaknesses. These weaknesses are also unrelated to Anthropic’s rec…&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/</guid>
-      <pubDate>Sat, 05 Dec 2026 18:13:53 +0000</pubDate>
+      <title>The Verge’s 2026 in review</title>
+      <link>https://www.theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables</link>
+      <description>&lt;p&gt;AI | The Verge · score 0.41&lt;/p&gt;&lt;p&gt;2026 was a year worth remembering, for better or worse. Over the next month, The Verge will once again be publishing our reporters’ reflections on the last 12 months of tech, political, and cultural trends. If you’ve struggled to keep straight the AI breakthroughs from the AI security disasters, the CEO scandals from the RAM […]&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://www.theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables</guid>
+      <pubDate>Tue, 08 Dec 2026 13:35:49 +0000</pubDate>
     </item>
     <item>
-      <title>Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)</title>
-      <link>https://simonwillison.net/2026/Dec/5/datasette-agent/</link>
-      <description>&lt;p&gt;Simon Willison&amp;#x27;s Weblog · score 0.33&lt;/p&gt;&lt;p&gt;Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5) A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite database. This demo also shows Datasette Agent&amp;#x27;s integration with Datasette Charts , including asking the agent to add annotations to a chart to explain a gap in the visualized data. I recorded the video using the agent.datasette.io preview instance, which you can sign in to with GitHub (authentication is there purely to discourage abuse) to try out Datasette Agent yourself. I&amp;#x27;ve…&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/5/datasette-agent/</guid>
-      <pubDate>Sat, 05 Dec 2026 23:57:34 +0000</pubDate>
+      <title>HOST-CT: lesion-aware holistic organ-structured tokens for compact CT representations</title>
+      <link>https://arxiv.org/abs/2612.10519v1</link>
+      <description>&lt;p&gt;arXiv Query: search_query=all:&amp;quot;foundation model&amp;quot; AND all:medical AND all:segmen… · score 0.39&lt;/p&gt;&lt;p&gt;Foundation models for computed tomography (CT) usually compress an examination into a single global representation, whereas clinical reading proceeds organ by organ and distinguishes lesions from unaffected tissue. Here, we present HOST-CT, an anatomy-guided encoder with 5.9 million parameters that represents each of 27 organs and tissues using a lesion token and a host token. Pretrained on 43,291 CT examinations, HOST-CT performed on par with or better than image-only foundation models one to two orders of magnitude larger across disease onset, radiological findings, survival and metastasis…&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.10519v1</guid>
+      <pubDate>Mon, 07 Dec 2026 07:36:23 +0000</pubDate>
     </item>
     <item>
-      <title>Quoting Lawrence Lessig</title>
-      <link>https://simonwillison.net/2026/Dec/5/lawrence-lessig/</link>
-      <description>&lt;p&gt;Simon Willison&amp;#x27;s Weblog · score 0.31&lt;/p&gt;&lt;p&gt;The point is that we live in a society where all sorts of important people constantly use others to do their writing and speaking and preparation for speaking. All of us have adapted to that reality by ignoring the fact that the writing is not done exclusively by the person said to have written the work. All of us understand these important people have other people working for them. So why don’t ordinary people get the same privilege? [...] Or at least if we are, as a culture, going to start shaming ordinary people for using AI, then let’s at least be consistent. If the relatively powerless a…&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/5/lawrence-lessig/</guid>
-      <pubDate>Sat, 05 Dec 2026 06:14:18 +0000</pubDate>
+      <title>Learning Generalist CT Representations through Heterogeneous Multi-Model Distillation</title>
+      <link>https://arxiv.org/abs/2612.13337v1</link>
+      <description>&lt;p&gt;arXiv Query: search_query=all:&amp;quot;foundation model&amp;quot; AND all:medical AND all:segmen… · score 0.35&lt;/p&gt;&lt;p&gt;In medical imaging, foundation models (FMs) have emerged as powerful backbones for a wide range of downstream tasks.However, existing FMs are constrained by fixed input resolutions, fragmented task-specific knowledge, and the need for large-scale training corpora and substantial computational resources. To address these limitations, we propose multiteacher consolidation through self-supervised agglomerative distillation for computed tomography (MOSAIC), a resolution-flexible multi-teacher self-supervised distillation framework for CT representation learning that consolidates complementary kno…&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.13337v1</guid>
+      <pubDate>Tue, 08 Dec 2026 15:05:35 +0000</pubDate>
+    </item>
+    <item>
+      <title>Anthropic blocks Claude from cybersecurity research that could crack encryption</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research</link>
+      <description>&lt;p&gt;AI | The Verge · score 0.35&lt;/p&gt;&lt;p&gt;Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it&amp;#x27;s updating its usage policy in light of recent advancements that led its AI models to find weaknesses in cryptography. The safeguards will prevent users from using Claude to research […]&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research</guid>
+      <pubDate>Tue, 08 Dec 2026 21:31:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>DOJ links Megaspeed to alleged Nvidia chip smuggling</title>
+      <link>https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj</link>
+      <description>&lt;p&gt;AI | The Verge · score 0.31&lt;/p&gt;&lt;p&gt;The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia&amp;#x27;s powerful AI chips to China, as reported earlier by The Associated Press and The New York Times. The updated indictment, unsealed today, builds on a federal case against other individuals, including Super Micro cofounder Yih-Shyan &amp;quot;Wally&amp;quot; Liaw, […]&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj</guid>
+      <pubDate>Tue, 08 Dec 2026 19:40:46 +0000</pubDate>
+    </item>
+    <item>
+      <title>Quoting Anthropic</title>
+      <link>https://simonwillison.net/2026/Dec/8/anthropic/</link>
+      <description>&lt;p&gt;Simon Willison&amp;#x27;s Weblog · score 0.30&lt;/p&gt;&lt;p&gt;Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on. — Anthropic , Updates to our Usage Policy and cyber safeguards for cryptanalysis Tags: anthropic , claude , ai , llms , ai-ethics , generative-ai , ai-security-research , cryptography&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/8/anthropic/</guid>
+      <pubDate>Tue, 08 Dec 2026 19:17:25 +0000</pubDate>
     </item>
   </channel>
 </rss>
