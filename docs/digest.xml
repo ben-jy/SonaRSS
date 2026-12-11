@@ -8,27 +8,13 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 10 Dec 2026 05:32:37 +0000</lastBuildDate>
-    <item>
-      <title>GroupMedSAM: Lightweight Text-Guided Medical Image Segmentation via Group Fusion</title>
-      <link>https://arxiv.org/abs/2612.14050v1</link>
-      <description>&lt;p&gt;arXiv Query: search_query=all:&amp;quot;foundation model&amp;quot; AND all:medical AND all:segmen… · score 0.60&lt;/p&gt;&lt;p&gt;Foundation models such as SAM and MedSAM have exhibited strong out-of-distribution generalization for medical image segmentation; however, their reliance on geometric prompts limits their ability to resolve nested anatomical ambiguities (e.g., discriminating the left ventricle from the surrounding myocardium). Recent text-guided models, including BiomedParse and SAM3, alleviate this limitation but require hundreds of millions of parameters and costly training. To address these challenges, we propose GroupMedSAM, a lightweight framework that enables class-specific text-driven segmentation whil…&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.14050v1</guid>
-      <pubDate>Tue, 08 Dec 2026 22:26:59 +0000</pubDate>
-    </item>
+    <lastBuildDate>Fri, 11 Dec 2026 05:32:58 +0000</lastBuildDate>
     <item>
       <title>Google is rolling out its Gemini AI agent for work</title>
       <link>https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis</link>
       <description>&lt;p&gt;AI | The Verge · score 0.54&lt;/p&gt;&lt;p&gt;Google is now globally rolling out the Gemini agent, a work-focused AI agent that can accomplish tasks inside Google Workspace products and other connected services like Slack, and it&amp;#x27;s also announcing that people will be able to make specialized &amp;quot;Minis&amp;quot; AI agents for individual or team use. The Gemini agent runs in the cloud, meaning […]&lt;/p&gt;</description>
       <guid isPermaLink="true">https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis</guid>
       <pubDate>Wed, 09 Dec 2026 14:30:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)</title>
-      <link>https://simonwillison.net/2026/Dec/7/llm/</link>
-      <description>&lt;p&gt;Simon Willison&amp;#x27;s Weblog · score 0.52&lt;/p&gt;&lt;p&gt;The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7) I&amp;#x27;ve expanded the scope of my advent calendar series to include other projects in the wider Datasette ecosystem, so today&amp;#x27;s video is about LLM . I demonstrate the two biggest features to land in LLM this year, both from LLM 0.32 in August . The first is reasoning support: LLM can now display reasoning tokens from models as grey text on standard error, and those get logged and made available via the Python API as well. The second is the llm openai endpoint command, which can be. used to r…&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/7/llm/</guid>
-      <pubDate>Mon, 07 Dec 2026 23:57:32 +0000</pubDate>
     </item>
     <item>
       <title>MICS-Bench: A Benchmark of Foundation Models for Medical In-Context Segmentation</title>
@@ -38,11 +24,11 @@
       <pubDate>Tue, 08 Dec 2026 13:27:26 +0000</pubDate>
     </item>
     <item>
-      <title>RSI's human factors</title>
-      <link>https://www.interconnects.ai/p/rsis-human-factors</link>
-      <description>&lt;p&gt;Interconnects AI · score 0.47&lt;/p&gt;&lt;p&gt;How human emotions, organizations, and contributions are under-appreciated by the AI industry.&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://www.interconnects.ai/p/rsis-human-factors</guid>
-      <pubDate>Mon, 07 Dec 2026 22:01:39 +0000</pubDate>
+      <title>Cryptography for normies</title>
+      <link>https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai</link>
+      <description>&lt;p&gt;AI | The Verge · score 0.50&lt;/p&gt;&lt;p&gt;Last week, the federal government said that AI companies had found weaknesses in some of the cryptography that protects the internet. Details have been spotty. With a seemingly never-ending slew of government announcements, press releases, news stories, and social media rumors and speculation, it&amp;#x27;s hard to avoid feeling anxious about the possibility of AI breaking […]&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai</guid>
+      <pubDate>Thu, 10 Dec 2026 17:37:01 +0000</pubDate>
     </item>
     <item>
       <title>Uncertainty and Explainability in Cross-Domain Few-Shot Breast Ultrasound Image Segmentation</title>
@@ -52,13 +38,6 @@
       <pubDate>Wed, 09 Dec 2026 15:47:30 +0000</pubDate>
     </item>
     <item>
-      <title>Canva’s new AI agent can design across its entire platform</title>
-      <link>https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch</link>
-      <description>&lt;p&gt;AI | The Verge · score 0.45&lt;/p&gt;&lt;p&gt;Canva says it is upgrading its platform with a new AI agent that has a deeper understanding of its formats and tools, allowing it to create better designs more efficiently. The AI agent, called Cora, uses Canva&amp;#x27;s creative suite to generate presentations, docs, sheets, websites, social media posts, videos, and more, and it lets you […]&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch</guid>
-      <pubDate>Tue, 08 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)</title>
       <link>https://simonwillison.net/2026/Dec/9/running-local-llms/</link>
       <description>&lt;p&gt;Simon Willison&amp;#x27;s Weblog · score 0.44&lt;/p&gt;&lt;p&gt;Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9) datasette-llama-server is a brand new plugin for Datasette that uses a llama-server subprocess (from llama.cpp ) to serve local models that can then be prompted through Datasette Agent . In this video I demonstrate the new plugin running both Qwen 3.5 4B (2.7 GB) and Qwen 4 35B-A3B (58.8 GB) to explore data in Datasette, answer questions, and even build a custom dashboard using Datasette Apps . Since these are local models, all of this can run entirely offline once the models themselves have bee…&lt;/p&gt;</description>
@@ -66,25 +45,18 @@
       <pubDate>Wed, 09 Dec 2026 23:56:27 +0000</pubDate>
     </item>
     <item>
-      <title>Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it</title>
-      <link>https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety</link>
-      <description>&lt;p&gt;AI | The Verge · score 0.42&lt;/p&gt;&lt;p&gt;Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: &amp;quot;Humanity has lost control, collectively, over the AI we have created.&amp;quot; The response, he said, should be swift legislative action as Congress&amp;#x27; balance of power shifts. Smith said that IT teams across universities, utilities, and every other sector […]&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety</guid>
-      <pubDate>Tue, 08 Dec 2026 18:21:20 +0000</pubDate>
+      <title>Training the next Olmo with Google Cloud TPUs</title>
+      <link>https://huggingface.co/blog/allenai/google-cloud-neurips</link>
+      <description>&lt;p&gt;Hugging Face - Blog · score 0.43&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://huggingface.co/blog/allenai/google-cloud-neurips</guid>
+      <pubDate>Thu, 10 Dec 2026 15:05:52 +0000</pubDate>
     </item>
     <item>
-      <title>datasette-llm 0.3a0</title>
-      <link>https://simonwillison.net/2026/Dec/7/datasette-llm-2/</link>
-      <description>&lt;p&gt;Simon Willison&amp;#x27;s Weblog · score 0.41&lt;/p&gt;&lt;p&gt;Release: datasette-llm 0.3a0 Users with the new manage-llm-models permission can choose the default model for each purpose, and which models are allowed or blocked, at /-/llm . Settings in datasette.yaml take priority. Changes are stored in Datasette&amp;#x27;s internal database, and the page shows a history of who changed what. #14 Today&amp;#x27;s advent calendar video includes a demo of this feature at 4m26s . It looks like this: Tags: llm , datasette&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/7/datasette-llm-2/</guid>
-      <pubDate>Mon, 07 Dec 2026 07:03:41 +0000</pubDate>
-    </item>
-    <item>
-      <title>HOST-CT: lesion-aware holistic organ-structured tokens for compact CT representations</title>
-      <link>https://arxiv.org/abs/2612.10519v1</link>
-      <description>&lt;p&gt;arXiv Query: search_query=all:&amp;quot;foundation model&amp;quot; AND all:medical AND all:segmen… · score 0.39&lt;/p&gt;&lt;p&gt;Foundation models for computed tomography (CT) usually compress an examination into a single global representation, whereas clinical reading proceeds organ by organ and distinguishes lesions from unaffected tissue. Here, we present HOST-CT, an anatomy-guided encoder with 5.9 million parameters that represents each of 27 organs and tissues using a lesion token and a host token. Pretrained on 43,291 CT examinations, HOST-CT performed on par with or better than image-only foundation models one to two orders of magnitude larger across disease onset, radiological findings, survival and metastasis…&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.10519v1</guid>
-      <pubDate>Mon, 07 Dec 2026 07:36:23 +0000</pubDate>
+      <title>QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU</title>
+      <link>https://huggingface.co/blog/qvac/transcribepsy2</link>
+      <description>&lt;p&gt;Hugging Face - Blog · score 0.38&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://huggingface.co/blog/qvac/transcribepsy2</guid>
+      <pubDate>Thu, 10 Dec 2026 09:18:08 +0000</pubDate>
     </item>
     <item>
       <title>The transition to post-quantum cryptography is urgent but confusing</title>
@@ -94,11 +66,39 @@
       <pubDate>Wed, 09 Dec 2026 17:34:17 +0000</pubDate>
     </item>
     <item>
+      <title>I wore Google’s trendy new AI glasses for a week</title>
+      <link>https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on</link>
+      <description>&lt;p&gt;AI | The Verge · score 0.36&lt;/p&gt;&lt;p&gt;Earlier this week, I stood outside of the New York Public Library, yelling over the blare of taxis to chat with Gemini. The AI assistant, listening in through a pair of Android XR glasses on my head, recommended a few nearby coffee shops that served light bites and would look cool in photos. Its top […]&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on</guid>
+      <pubDate>Thu, 10 Dec 2026 14:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)</title>
       <link>https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx</link>
       <description>&lt;p&gt;Hugging Face - Blog · score 0.36&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
       <guid isPermaLink="true">https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx</guid>
       <pubDate>Wed, 09 Dec 2026 19:14:53 +0000</pubDate>
+    </item>
+    <item>
+      <title>Google’s new Gemini transcription models are built right into the app</title>
+      <link>https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model</link>
+      <description>&lt;p&gt;AI | The Verge · score 0.35&lt;/p&gt;&lt;p&gt;Google is launching two new AI models for audio transcription, and they&amp;#x27;ll be available to use inside the Gemini app, the company says. The models, Gemini Transcribe Live 1 and Gemini Transcribe 1, &amp;quot;deliver higher accuracy&amp;quot; and let users add as many as 1,000 custom terms, according to Google. Here&amp;#x27;s how Google describes the new […]&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model</guid>
+      <pubDate>Thu, 10 Dec 2026 19:29:32 +0000</pubDate>
+    </item>
+    <item>
+      <title>Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling</title>
+      <link>https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing</link>
+      <description>&lt;p&gt;AI | The Verge · score 0.35&lt;/p&gt;&lt;p&gt;Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will &amp;quot;retain ownership&amp;quot; of the computer systems it supplies to regional cloud providers, as reported earlier by Bloomberg. &amp;quot;Had […]&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing</guid>
+      <pubDate>Thu, 10 Dec 2026 21:28:16 +0000</pubDate>
+    </item>
+    <item>
+      <title>Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations</title>
+      <link>https://huggingface.co/blog/evaleval-eu-ai-office</link>
+      <description>&lt;p&gt;Hugging Face - Blog · score 0.35&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://huggingface.co/blog/evaleval-eu-ai-office</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Learning Generalist CT Representations through Heterogeneous Multi-Model Distillation</title>
@@ -108,11 +108,11 @@
       <pubDate>Tue, 08 Dec 2026 15:05:35 +0000</pubDate>
     </item>
     <item>
-      <title>Anthropic blocks Claude from cybersecurity research that could crack encryption</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research</link>
-      <description>&lt;p&gt;AI | The Verge · score 0.35&lt;/p&gt;&lt;p&gt;Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it&amp;#x27;s updating its usage policy in light of recent advancements that led its AI models to find weaknesses in cryptography. The safeguards will prevent users from using Claude to research […]&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research</guid>
-      <pubDate>Tue, 08 Dec 2026 21:31:00 +0000</pubDate>
+      <title>VOLT: 3D Medical Foundation Model for Volumetric Latent Tokenization</title>
+      <link>https://arxiv.org/abs/2612.17316v1</link>
+      <description>&lt;p&gt;arXiv Query: search_query=all:&amp;quot;foundation model&amp;quot; AND all:medical AND all:segmen… · score 0.34&lt;/p&gt;&lt;p&gt;Medical foundation model (FM) development faces a critical trade-off between semantically aligned multimodal models constrained by paired data and scalable scan-only models with weaker clinical grounding, compounded by volumetric anisotropy and the scarcity of paired scan-text data. To bridge this gap, we introduce VOLT, a 3D medical FM for high-fidelity volumetric tokenization trained through a two-stage report-free pretraining strategy. Stage-1 learns robust through-plane priors through Depth Shuffle reconstruction and discretizes latents into compact codewords using the proposed Additive B…&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.17316v1</guid>
+      <pubDate>Thu, 10 Dec 2026 18:57:09 +0000</pubDate>
     </item>
   </channel>
 </rss>
