@@ -8,27 +8,20 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Sat, 12 Dec 2026 05:33:37 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 05:31:25 +0000</lastBuildDate>
     <item>
-      <title>Cryptography for normies</title>
-      <link>https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai</link>
-      <description>&lt;p&gt;AI | The Verge · score 0.50&lt;/p&gt;&lt;p&gt;Last week, the federal government said that AI companies had found weaknesses in some of the cryptography that protects the internet. Details have been spotty. With a seemingly never-ending slew of government announcements, press releases, news stories, and social media rumors and speculation, it&amp;#x27;s hard to avoid feeling anxious about the possibility of AI breaking […]&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai</guid>
-      <pubDate>Thu, 10 Dec 2026 17:37:01 +0000</pubDate>
+      <title>How US and Chinese LLMs Build on Each Other</title>
+      <link>https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on</link>
+      <description>&lt;p&gt;Ahead of AI · score 0.54&lt;/p&gt;&lt;p&gt;Where Components in Modern LLM Architectures Came From and How These Ideas Traveled Between Research Labs&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on</guid>
+      <pubDate>Sat, 12 Dec 2026 12:21:28 +0000</pubDate>
     </item>
     <item>
-      <title>Uncertainty and Explainability in Cross-Domain Few-Shot Breast Ultrasound Image Segmentation</title>
-      <link>https://arxiv.org/abs/2612.15184v1</link>
-      <description>&lt;p&gt;arXiv Query: search_query=all:ultrasound AND all:segmentation&amp;amp;id_list=&amp;amp;start=0&amp;amp;… · score 0.46&lt;/p&gt;&lt;p&gt;Breast ultrasound segmentation models based on artificial intelligence systems degrade under scanner shift and can fail silently, producing confident but wrong boundaries. We show that accuracy and reliability are separable: the backbone governs the mean accuracy, while pixel-wise uncertainty from the probabilistic model makes errors reviewable without a detectable change in mean Dice. We developed a probabilistic few-shot framework for lesion segmentation, not malignancy classification, compared it with a deterministic head, and evaluated it in a retrospective, leave-one-domain-out study cov…&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.15184v1</guid>
-      <pubDate>Wed, 09 Dec 2026 15:47:30 +0000</pubDate>
-    </item>
-    <item>
-      <title>Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)</title>
-      <link>https://simonwillison.net/2026/Dec/9/running-local-llms/</link>
-      <description>&lt;p&gt;Simon Willison&amp;#x27;s Weblog · score 0.44&lt;/p&gt;&lt;p&gt;Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9) datasette-llama-server is a brand new plugin for Datasette that uses a llama-server subprocess (from llama.cpp ) to serve local models that can then be prompted through Datasette Agent . In this video I demonstrate the new plugin running both Qwen 3.5 4B (2.7 GB) and Qwen 4 35B-A3B (58.8 GB) to explore data in Datasette, answer questions, and even build a custom dashboard using Datasette Apps . Since these are local models, all of this can run entirely offline once the models themselves have bee…&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/9/running-local-llms/</guid>
-      <pubDate>Wed, 09 Dec 2026 23:56:27 +0000</pubDate>
+      <title>AI fan films have none of their low-budget predecessors’ human charm</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman</link>
+      <description>&lt;p&gt;AI | The Verge · score 0.46&lt;/p&gt;&lt;p&gt;Most of this year&amp;#x27;s bigger AI &amp;quot;films&amp;quot; like Odysseus: The Fall have just been pale imitations of studio blockbusters. They&amp;#x27;ve been sloppy, but you could see how their creators were trying to mimic the look and feel of professionally produced, prestige features. But one of the latest series of AI productions to hit the internet […]&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman</guid>
+      <pubDate>Sat, 12 Dec 2026 12:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Training the next Olmo with Google Cloud TPUs</title>
@@ -36,6 +29,13 @@
       <description>&lt;p&gt;Hugging Face - Blog · score 0.43&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
       <guid isPermaLink="true">https://huggingface.co/blog/allenai/google-cloud-neurips</guid>
       <pubDate>Thu, 10 Dec 2026 15:05:52 +0000</pubDate>
+    </item>
+    <item>
+      <title>Researchers derailed AI cyberattacks with video games</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games</link>
+      <description>&lt;p&gt;AI | The Verge · score 0.42&lt;/p&gt;&lt;p&gt;Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in their way, in the form of games modeled on Tetris, Space Invaders, Breakout, […]&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games</guid>
+      <pubDate>Sat, 12 Dec 2026 19:13:02 +0000</pubDate>
     </item>
     <item>
       <title>OpenAI says GPT-6.3 Astra now natively understands video and audio</title>
@@ -52,18 +52,18 @@
       <pubDate>Fri, 11 Dec 2026 13:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>OpenAI’s new water and power numbers are missing the big picture</title>
+      <link>https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures</link>
+      <description>&lt;p&gt;AI | The Verge · score 0.38&lt;/p&gt;&lt;p&gt;OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or roughly 15 seconds of television […]&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures</guid>
+      <pubDate>Sat, 12 Dec 2026 17:24:57 +0000</pubDate>
+    </item>
+    <item>
       <title>QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU</title>
       <link>https://huggingface.co/blog/qvac/transcribepsy2</link>
       <description>&lt;p&gt;Hugging Face - Blog · score 0.38&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
       <guid isPermaLink="true">https://huggingface.co/blog/qvac/transcribepsy2</guid>
       <pubDate>Thu, 10 Dec 2026 09:18:08 +0000</pubDate>
-    </item>
-    <item>
-      <title>What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)</title>
-      <link>https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx</link>
-      <description>&lt;p&gt;Hugging Face - Blog · score 0.36&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx</guid>
-      <pubDate>Wed, 09 Dec 2026 19:14:53 +0000</pubDate>
     </item>
     <item>
       <title>Google’s SynthID Detector is checking for C2PA metadata now</title>
@@ -73,27 +73,6 @@
       <pubDate>Fri, 11 Dec 2026 23:13:05 +0000</pubDate>
     </item>
     <item>
-      <title>Google’s new Gemini transcription models are built right into the app</title>
-      <link>https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model</link>
-      <description>&lt;p&gt;AI | The Verge · score 0.35&lt;/p&gt;&lt;p&gt;Google is launching two new AI models for audio transcription, and they&amp;#x27;ll be available to use inside the Gemini app, the company says. The models, Gemini Transcribe Live 1 and Gemini Transcribe 1, &amp;quot;deliver higher accuracy&amp;quot; and let users add as many as 1,000 custom terms, according to Google. Here&amp;#x27;s how Google describes the new […]&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model</guid>
-      <pubDate>Thu, 10 Dec 2026 19:29:32 +0000</pubDate>
-    </item>
-    <item>
-      <title>Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling</title>
-      <link>https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing</link>
-      <description>&lt;p&gt;AI | The Verge · score 0.35&lt;/p&gt;&lt;p&gt;Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will &amp;quot;retain ownership&amp;quot; of the computer systems it supplies to regional cloud providers, as reported earlier by Bloomberg. &amp;quot;Had […]&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing</guid>
-      <pubDate>Thu, 10 Dec 2026 21:28:16 +0000</pubDate>
-    </item>
-    <item>
-      <title>Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations</title>
-      <link>https://huggingface.co/blog/evaleval-eu-ai-office</link>
-      <description>&lt;p&gt;Hugging Face - Blog · score 0.35&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://huggingface.co/blog/evaleval-eu-ai-office</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>VOLT: 3D Medical Foundation Model for Volumetric Latent Tokenization</title>
       <link>https://arxiv.org/abs/2612.17316v1</link>
       <description>&lt;p&gt;arXiv Query: search_query=all:&amp;quot;foundation model&amp;quot; AND all:medical AND all:segmen… · score 0.34&lt;/p&gt;&lt;p&gt;Medical foundation model (FM) development faces a critical trade-off between semantically aligned multimodal models constrained by paired data and scalable scan-only models with weaker clinical grounding, compounded by volumetric anisotropy and the scarcity of paired scan-text data. To bridge this gap, we introduce VOLT, a 3D medical FM for high-fidelity volumetric tokenization trained through a two-stage report-free pretraining strategy. Stage-1 learns robust through-plane priors through Depth Shuffle reconstruction and discretizes latents into compact codewords using the proposed Additive B…&lt;/p&gt;</description>
@@ -101,18 +80,32 @@
       <pubDate>Thu, 10 Dec 2026 18:57:09 +0000</pubDate>
     </item>
     <item>
-      <title>datasette-llama-server 0.1a0</title>
-      <link>https://simonwillison.net/2026/Dec/9/datasette-llama-server/</link>
-      <description>&lt;p&gt;Simon Willison&amp;#x27;s Weblog · score 0.33&lt;/p&gt;&lt;p&gt;Release: datasette-llama-server 0.1a0 The llama-server binary from the llama.cpp project is a gem - it can serve any GGUF model from Hugging Face with an OpenAI-compatible API (both chat completion and responses variations) and a neat JavaScript UI as well. The server also provides HTTP API endpoints for loading new models and checking on the server status... which enabled this new Datasette plugin. Install datasette-llama-server and Datasette gains a new page for managing a llama-server subprocess, including selecting which models are loading and even installing new ones from Hugging Face: T…&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/9/datasette-llama-server/</guid>
-      <pubDate>Wed, 09 Dec 2026 22:49:53 +0000</pubDate>
-    </item>
-    <item>
       <title>The Open Data Behind Nemotron Models</title>
       <link>https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models</link>
       <description>&lt;p&gt;Hugging Face - Blog · score 0.33&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
       <guid isPermaLink="true">https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models</guid>
       <pubDate>Thu, 10 Dec 2026 19:15:09 +0000</pubDate>
+    </item>
+    <item>
+      <title>The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude</title>
+      <link>https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants</link>
+      <description>&lt;p&gt;AI | The Verge · score 0.33&lt;/p&gt;&lt;p&gt;Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released smart display, as reported by 9to5Mac. As part of the update, &amp;quot;Supported third-party voice-based conversation apps automatically appear on HomeView when connected […]&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants</guid>
+      <pubDate>Thu, 10 Dec 2026 21:59:56 +0000</pubDate>
+    </item>
+    <item>
+      <title>After outcry, Chamberlain decides it doesn’t own your data</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property</link>
+      <description>&lt;p&gt;AI | The Verge · score 0.32&lt;/p&gt;&lt;p&gt;On Friday, we told you how garage door opener giant Chamberlain had seemingly given itself a forever license to do anything it wants with your data, including training AI, in new MyQ Terms of Service effective January 6th for Chamberlain and Liftmaster openers and cameras. But it appears the company has thought better of that. […]&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property</guid>
+      <pubDate>Fri, 11 Dec 2026 09:07:13 +0000</pubDate>
+    </item>
+    <item>
+      <title>Advice for new people in ML</title>
+      <link>https://www.interconnects.ai/p/advice-for-new-people-in-ml</link>
+      <description>&lt;p&gt;Interconnects AI · score 0.32&lt;/p&gt;&lt;p&gt;I was invited to give a talk at the New in ML workshop at NeurIPS 2026.&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://www.interconnects.ai/p/advice-for-new-people-in-ml</guid>
+      <pubDate>Fri, 11 Dec 2026 14:29:50 +0000</pubDate>
     </item>
   </channel>
 </rss>
