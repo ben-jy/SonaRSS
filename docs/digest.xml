@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Sun, 13 Dec 2026 05:31:25 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 05:34:07 +0000</lastBuildDate>
     <item>
       <title>How US and Chinese LLMs Build on Each Other</title>
       <link>https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on</link>
@@ -24,11 +24,11 @@
       <pubDate>Sat, 12 Dec 2026 12:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Training the next Olmo with Google Cloud TPUs</title>
-      <link>https://huggingface.co/blog/allenai/google-cloud-neurips</link>
-      <description>&lt;p&gt;Hugging Face - Blog · score 0.43&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://huggingface.co/blog/allenai/google-cloud-neurips</guid>
-      <pubDate>Thu, 10 Dec 2026 15:05:52 +0000</pubDate>
+      <title>Segmento: Flexible In-Context Segmentation of 3D Biomedical Imaging Datasets</title>
+      <link>https://arxiv.org/abs/2612.18696v1</link>
+      <description>&lt;p&gt;arXiv Query: search_query=all:&amp;quot;foundation model&amp;quot; AND all:medical AND all:segmen… · score 0.45&lt;/p&gt;&lt;p&gt;Biomedical scientists routinely image organisms, structures, and pathologies that are not represented in existing datasets or encountered during the training of segmentation foundation models. Consequently, these models often perform poorly on such data and require adaptation. While annotating a handful of volumes for fine-tuning is often feasible, retraining itself demands substantial compute and, crucially, machine learning expertise that most biomedical scientists lack. We present Segmento, a system that segments multiple labels in new 3D biomedical datasets given only a few annotated exam…&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.18696v1</guid>
+      <pubDate>Fri, 11 Dec 2026 15:33:20 +0000</pubDate>
     </item>
     <item>
       <title>Researchers derailed AI cyberattacks with video games</title>
@@ -59,39 +59,11 @@
       <pubDate>Sat, 12 Dec 2026 17:24:57 +0000</pubDate>
     </item>
     <item>
-      <title>QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU</title>
-      <link>https://huggingface.co/blog/qvac/transcribepsy2</link>
-      <description>&lt;p&gt;Hugging Face - Blog · score 0.38&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://huggingface.co/blog/qvac/transcribepsy2</guid>
-      <pubDate>Thu, 10 Dec 2026 09:18:08 +0000</pubDate>
-    </item>
-    <item>
       <title>Google’s SynthID Detector is checking for C2PA metadata now</title>
       <link>https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video</link>
       <description>&lt;p&gt;AI | The Verge · score 0.35&lt;/p&gt;&lt;p&gt;Now Google&amp;#x27;s SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited with AI, but it&amp;#x27;s only supported by a few companies currently, including […]&lt;/p&gt;</description>
       <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video</guid>
       <pubDate>Fri, 11 Dec 2026 23:13:05 +0000</pubDate>
-    </item>
-    <item>
-      <title>VOLT: 3D Medical Foundation Model for Volumetric Latent Tokenization</title>
-      <link>https://arxiv.org/abs/2612.17316v1</link>
-      <description>&lt;p&gt;arXiv Query: search_query=all:&amp;quot;foundation model&amp;quot; AND all:medical AND all:segmen… · score 0.34&lt;/p&gt;&lt;p&gt;Medical foundation model (FM) development faces a critical trade-off between semantically aligned multimodal models constrained by paired data and scalable scan-only models with weaker clinical grounding, compounded by volumetric anisotropy and the scarcity of paired scan-text data. To bridge this gap, we introduce VOLT, a 3D medical FM for high-fidelity volumetric tokenization trained through a two-stage report-free pretraining strategy. Stage-1 learns robust through-plane priors through Depth Shuffle reconstruction and discretizes latents into compact codewords using the proposed Additive B…&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.17316v1</guid>
-      <pubDate>Thu, 10 Dec 2026 18:57:09 +0000</pubDate>
-    </item>
-    <item>
-      <title>The Open Data Behind Nemotron Models</title>
-      <link>https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models</link>
-      <description>&lt;p&gt;Hugging Face - Blog · score 0.33&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models</guid>
-      <pubDate>Thu, 10 Dec 2026 19:15:09 +0000</pubDate>
-    </item>
-    <item>
-      <title>The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude</title>
-      <link>https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants</link>
-      <description>&lt;p&gt;AI | The Verge · score 0.33&lt;/p&gt;&lt;p&gt;Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released smart display, as reported by 9to5Mac. As part of the update, &amp;quot;Supported third-party voice-based conversation apps automatically appear on HomeView when connected […]&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants</guid>
-      <pubDate>Thu, 10 Dec 2026 21:59:56 +0000</pubDate>
     </item>
     <item>
       <title>After outcry, Chamberlain decides it doesn’t own your data</title>
@@ -106,6 +78,20 @@
       <description>&lt;p&gt;Interconnects AI · score 0.32&lt;/p&gt;&lt;p&gt;I was invited to give a talk at the New in ML workshop at NeurIPS 2026.&lt;/p&gt;</description>
       <guid isPermaLink="true">https://www.interconnects.ai/p/advice-for-new-people-in-ml</guid>
       <pubDate>Fri, 11 Dec 2026 14:29:50 +0000</pubDate>
+    </item>
+    <item>
+      <title>GPT-6.3 Astra is a beast at video creation and 3D modeling</title>
+      <link>https://simonwillison.net/2026/Dec/13/astra-is-a-beast/</link>
+      <description>&lt;p&gt;Simon Willison&amp;#x27;s Weblog · score 0.31&lt;/p&gt;&lt;p&gt;It&amp;#x27;s only been generally available for about 48 hours, but it&amp;#x27;s quickly becoming apparent that one of the most impressive capabilities of OpenAI&amp;#x27;s new GPT-6.3 Astra is its talent for 2D and 3D animation and modeling. I&amp;#x27;ll share some of my own experiments and dig into how it achieved these results. 2D animated AI mega-slop Matthew Berman shared his result for the prompt &amp;quot;Make the most AI-slop video you possibly can&amp;quot;. I couldn&amp;#x27;t resist trying that exact prompt myself. I ran it using the ChatGPT iOS app, in a fresh &amp;quot;Work&amp;quot; session using GPT-6.3 Astra Ultra. Here&amp;#x27;s the resulting abomination: Astra…&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/13/astra-is-a-beast/</guid>
+      <pubDate>Sun, 13 Dec 2026 22:16:51 +0000</pubDate>
+    </item>
+    <item>
+      <title>shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)</title>
+      <link>https://simonwillison.net/2026/Dec/13/shot-scraper-video/</link>
+      <description>&lt;p&gt;Simon Willison&amp;#x27;s Weblog · score 0.30&lt;/p&gt;&lt;p&gt;shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13) Earlier this year I added the shot-scraper video command to my shot-scraper CLI tool for taking screenshots and interacting with web pages from the terminal. shot-scraper video uses a YAML format to describe a sequence of actions to be taken against a website while recording a video. The format is designed to be easy for agents to write, after first reading the shot-scraper video --help output to learn the syntax. Tags: youtube , shot-scraper , coding-agents&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/13/shot-scraper-video/</guid>
+      <pubDate>Sun, 13 Dec 2026 23:45:15 +0000</pubDate>
     </item>
   </channel>
 </rss>
