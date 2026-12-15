@@ -8,13 +8,34 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 05:34:07 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 05:33:17 +0000</lastBuildDate>
+    <item>
+      <title>Brain Tumor Detection using intraoperative Ultrasound (ioUS)</title>
+      <link>https://arxiv.org/abs/2612.20243v1</link>
+      <description>&lt;p&gt;arXiv Query: search_query=all:ultrasound AND all:segmentation&amp;amp;id_list=&amp;amp;start=0&amp;amp;… · score 0.56&lt;/p&gt;&lt;p&gt;Intraoperative ultrasound (ioUS) is an inexpensive, real-time alternative to intraoperative MRI for guiding glioma resection, but its images are noisy, contain artifacts, and offer low contrast between healthy and tumorous tissue, which makes automated tumor delineation challenging. Prior work on the Brain Tumor Intraoperative Ultrasound (BraTioUS) dataset has shown that deep learning can segment gliomas in ioUS, reaching a median Dice similarity coefficient (DSC) of 0.90 with nnU-Net. In this study we evaluate three state-of-the-art architectures, YOLO26, nnU-Net, and MedSAM2, on BraTioUS un…&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.20243v1</guid>
+      <pubDate>Sat, 12 Dec 2026 21:02:55 +0000</pubDate>
+    </item>
     <item>
       <title>How US and Chinese LLMs Build on Each Other</title>
       <link>https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on</link>
       <description>&lt;p&gt;Ahead of AI · score 0.54&lt;/p&gt;&lt;p&gt;Where Components in Modern LLM Architectures Came From and How These Ideas Traveled Between Research Labs&lt;/p&gt;</description>
       <guid isPermaLink="true">https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on</guid>
       <pubDate>Sat, 12 Dec 2026 12:21:28 +0000</pubDate>
+    </item>
+    <item>
+      <title>Gemini AI is getting a Muse-like agentic makeover</title>
+      <link>https://www.theverge.com/tech/1055733/google-gemini-ai-agent</link>
+      <description>&lt;p&gt;AI | The Verge · score 0.50&lt;/p&gt;&lt;p&gt;Google is giving Gemini a big revamp that makes it look and work more similarly to buzzy AI agents like Meta&amp;#x27;s Muse. Google is playing a little catch-up here. While Google arguably beat Meta to AI agents with the impressive Gemini Spark earlier this year, that was initially gated behind Google&amp;#x27;s AI Ultra plan, and […]&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://www.theverge.com/tech/1055733/google-gemini-ai-agent</guid>
+      <pubDate>Mon, 14 Dec 2026 17:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Do Foundation Models Converge to the Same Representation of Fetal Ultrasound?</title>
+      <link>https://arxiv.org/abs/2612.19954v1</link>
+      <description>&lt;p&gt;arXiv Query: search_query=all:ultrasound AND all:segmentation&amp;amp;id_list=&amp;amp;start=0&amp;amp;… · score 0.47&lt;/p&gt;&lt;p&gt;Foundation models enable high accuracy in data-scarce medical image analysis by providing rich image representations learned from large datasets, often outside the target imaging modality. Despite their rapid proliferation, evaluations focus on downstream accuracy and not on what the models represent or whether different models learn consistent representations. The Platonic Representation Hypothesis holds that models trained with different objectives and data converge towards a shared representation as they grow in scale and capability, but fetal ultrasound differs from natural images in its…&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.19954v1</guid>
+      <pubDate>Sat, 12 Dec 2026 13:25:32 +0000</pubDate>
     </item>
     <item>
       <title>AI fan films have none of their low-budget predecessors’ human charm</title>
@@ -24,13 +45,6 @@
       <pubDate>Sat, 12 Dec 2026 12:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Segmento: Flexible In-Context Segmentation of 3D Biomedical Imaging Datasets</title>
-      <link>https://arxiv.org/abs/2612.18696v1</link>
-      <description>&lt;p&gt;arXiv Query: search_query=all:&amp;quot;foundation model&amp;quot; AND all:medical AND all:segmen… · score 0.45&lt;/p&gt;&lt;p&gt;Biomedical scientists routinely image organisms, structures, and pathologies that are not represented in existing datasets or encountered during the training of segmentation foundation models. Consequently, these models often perform poorly on such data and require adaptation. While annotating a handful of volumes for fine-tuning is often feasible, retraining itself demands substantial compute and, crucially, machine learning expertise that most biomedical scientists lack. We present Segmento, a system that segments multiple labels in new 3D biomedical datasets given only a few annotated exam…&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.18696v1</guid>
-      <pubDate>Fri, 11 Dec 2026 15:33:20 +0000</pubDate>
-    </item>
-    <item>
       <title>Researchers derailed AI cyberattacks with video games</title>
       <link>https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games</link>
       <description>&lt;p&gt;AI | The Verge · score 0.42&lt;/p&gt;&lt;p&gt;Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in their way, in the form of games modeled on Tetris, Space Invaders, Breakout, […]&lt;/p&gt;</description>
@@ -38,18 +52,18 @@
       <pubDate>Sat, 12 Dec 2026 19:13:02 +0000</pubDate>
     </item>
     <item>
-      <title>OpenAI says GPT-6.3 Astra now natively understands video and audio</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra</link>
-      <description>&lt;p&gt;AI | The Verge · score 0.42&lt;/p&gt;&lt;p&gt;OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and text transcripts first, GPT-6.3 Astra can process this information directly. The result is major […]&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra</guid>
-      <pubDate>Fri, 11 Dec 2026 19:00:00 +0000</pubDate>
+      <title>Quoting Sarah Drasner</title>
+      <link>https://simonwillison.net/2026/Dec/14/sarah-drasner/</link>
+      <description>&lt;p&gt;Simon Willison&amp;#x27;s Weblog · score 0.39&lt;/p&gt;&lt;p&gt;AI has changed things : it absorbs a lot of the toolchain and FFI/binding friction that kept teams away from targeting WASM, while creating a massive new need for fast, portable sandboxes. [...] You don&amp;#x27;t need a Google-sized platform team to care anymore. If you&amp;#x27;re building plugin systems, edge compute, multi-client shared logic, or sandboxes for agent-generated code, the math on WASM has changed. Worth a fresh look if you wrote it off a couple years ago. — Sarah Drasner , Recalculating How We Use WebAssembly Tags: sandboxing , webassembly&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/14/sarah-drasner/</guid>
+      <pubDate>Mon, 14 Dec 2026 23:01:10 +0000</pubDate>
     </item>
     <item>
-      <title>Elizabeth Warren is sharpening her knives for the AI industry</title>
-      <link>https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang</link>
-      <description>&lt;p&gt;AI | The Verge · score 0.41&lt;/p&gt;&lt;p&gt;Sen. Elizabeth Warren (D-MA) is ready to use her power as incoming chair of the Senate Banking Committee to rein in AI - even if it means threatening executives with prison. &amp;quot;Companies and executives shouldn&amp;#x27;t be able to escape civil and criminal accountability for harms their AI models cause,&amp;quot; Warren said in a speech at […]&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang</guid>
-      <pubDate>Fri, 11 Dec 2026 13:00:00 +0000</pubDate>
+      <title>Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri</title>
+      <link>https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview</link>
+      <description>&lt;p&gt;AI | The Verge · score 0.38&lt;/p&gt;&lt;p&gt;If you ask John Ternus, Apple isn&amp;#x27;t &amp;quot;passive&amp;quot; on AI - it just doesn&amp;#x27;t want to &amp;quot;ship technology for technology&amp;#x27;s sake.&amp;quot; Apple&amp;#x27;s sluggish roll-out of its AI features was one of the biggest problems facing Apple&amp;#x27;s new CEO when he took over for Tim Cook earlier this year, as the company continues to lag behind […]&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview</guid>
+      <pubDate>Mon, 14 Dec 2026 17:37:01 +0000</pubDate>
     </item>
     <item>
       <title>OpenAI’s new water and power numbers are missing the big picture</title>
@@ -59,25 +73,32 @@
       <pubDate>Sat, 12 Dec 2026 17:24:57 +0000</pubDate>
     </item>
     <item>
-      <title>Google’s SynthID Detector is checking for C2PA metadata now</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video</link>
-      <description>&lt;p&gt;AI | The Verge · score 0.35&lt;/p&gt;&lt;p&gt;Now Google&amp;#x27;s SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited with AI, but it&amp;#x27;s only supported by a few companies currently, including […]&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video</guid>
-      <pubDate>Fri, 11 Dec 2026 23:13:05 +0000</pubDate>
+      <title>Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid open-models’ regulatory uncertainty</title>
+      <link>https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek</link>
+      <description>&lt;p&gt;Interconnects AI · score 0.34&lt;/p&gt;&lt;p&gt;The (American) frontier also moves with the release of Kimi K3.1 Pro, Inkling-Small and Amazon Ergo&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek</guid>
+      <pubDate>Mon, 14 Dec 2026 13:46:03 +0000</pubDate>
     </item>
     <item>
-      <title>After outcry, Chamberlain decides it doesn’t own your data</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property</link>
-      <description>&lt;p&gt;AI | The Verge · score 0.32&lt;/p&gt;&lt;p&gt;On Friday, we told you how garage door opener giant Chamberlain had seemingly given itself a forever license to do anything it wants with your data, including training AI, in new MyQ Terms of Service effective January 6th for Chamberlain and Liftmaster openers and cameras. But it appears the company has thought better of that. […]&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property</guid>
-      <pubDate>Fri, 11 Dec 2026 09:07:13 +0000</pubDate>
+      <title>Publishers say Meta planned book-scanning operation to train AI on millions of titles</title>
+      <link>https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning</link>
+      <description>&lt;p&gt;AI | The Verge · score 0.34&lt;/p&gt;&lt;p&gt;Meta aimed to avoid book piracy concerns when training its AI models by purchasing millions of physical copies and running them through industrial scanners - potentially destroying them in the process, according to a report from Politico. Internal documents revealed as part of copyright lawsuits against Meta lay out &amp;quot;Project Vellum,&amp;quot; an operation that at […]&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning</guid>
+      <pubDate>Mon, 14 Dec 2026 15:27:04 +0000</pubDate>
     </item>
     <item>
-      <title>Advice for new people in ML</title>
-      <link>https://www.interconnects.ai/p/advice-for-new-people-in-ml</link>
-      <description>&lt;p&gt;Interconnects AI · score 0.32&lt;/p&gt;&lt;p&gt;I was invited to give a talk at the New in ML workshop at NeurIPS 2026.&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://www.interconnects.ai/p/advice-for-new-people-in-ml</guid>
-      <pubDate>Fri, 11 Dec 2026 14:29:50 +0000</pubDate>
+      <title>Stack Overflow’s boss insists it isn’t dying</title>
+      <link>https://www.theverge.com/podcast/1049447/stack-overflow-ceo-prashanth-chandrasekar-ai-coding-agents-claude-code-codex</link>
+      <description>&lt;p&gt;AI | The Verge · score 0.33&lt;/p&gt;&lt;p&gt;Today, I’m talking with Stack Overflow CEO Prashanth Chandrasekar. It’s Prasanth’s third time on the show, and it’s fair to say our conversations about what Stack Overflow is and who it’s for have been radically different every time. That’s because of AI, of course; agents are now writing an enormous amount of code, and Stack […]&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://www.theverge.com/podcast/1049447/stack-overflow-ceo-prashanth-chandrasekar-ai-coding-agents-claude-code-codex</guid>
+      <pubDate>Mon, 14 Dec 2026 15:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>OpenAI claims ChatGPT will use your computer faster than you can with Skydive</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use</link>
+      <description>&lt;p&gt;AI | The Verge · score 0.32&lt;/p&gt;&lt;p&gt;OpenAI is rolling out a big upgrade to ChatGPT&amp;#x27;s macOS desktop app, saying it can now control your computer to get things done &amp;quot;in a fraction of the time it would take a human.&amp;quot; It&amp;#x27;s calling the speedier interface Skydive, and it operates using OpenAI&amp;#x27;s new GPT-6.1 Terra model, allowing it to click through apps, […]&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use</guid>
+      <pubDate>Mon, 14 Dec 2026 19:00:00 +0000</pubDate>
     </item>
     <item>
       <title>GPT-6.3 Astra is a beast at video creation and 3D modeling</title>
