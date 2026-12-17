@@ -8,27 +8,27 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 05:27:14 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 05:28:26 +0000</lastBuildDate>
+    <item>
+      <title>OpenAI thinks AI agents need to get simpler</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview</link>
+      <description>&lt;p&gt;AI | The Verge · score 0.69&lt;/p&gt;&lt;p&gt;Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech&amp;#x27;s development: There was the year of ideation, the year of experimentation, the year of deployment, and - most recently - the year of actually becoming able to handle real-world tasks. Thibault Sottiaux, OpenAI&amp;#x27;s head of […]&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview</guid>
+      <pubDate>Wed, 16 Dec 2026 16:33:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>States sue AI giants to halt ‘ultrahazardous’ AI development</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity</link>
+      <description>&lt;p&gt;AI | The Verge · score 0.57&lt;/p&gt;&lt;p&gt;Four states are suing some of the world&amp;#x27;s biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of increasingly powerful AI models that they say pose a threat to public safety. The lawsuit, first reported by The New York Times, comes amid mounting concerns that AI companies […]&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity</guid>
+      <pubDate>Wed, 16 Dec 2026 13:13:06 +0000</pubDate>
+    </item>
     <item>
       <title>The New York Times reaches AI licensing deal with Google</title>
       <link>https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal</link>
       <description>&lt;p&gt;AI | The Verge · score 0.52&lt;/p&gt;&lt;p&gt;The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, Google can train its AI models on the NYT&amp;#x27;s articles, as well as include summaries and excerpts of them across its AI products, according to TheWrap. This marks the second AI licensing agreement […]&lt;/p&gt;</description>
       <guid isPermaLink="true">https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal</guid>
       <pubDate>Tue, 15 Dec 2026 21:09:49 +0000</pubDate>
-    </item>
-    <item>
-      <title>In 2026, AI entertainment was still too sloppy for its own good</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky</link>
-      <description>&lt;p&gt;AI | The Verge · score 0.52&lt;/p&gt;&lt;p&gt;Last year, there was far more discussion about how generative AI could transform Hollywood than there were actual films or series created with the technology. But in 2026, a number of different studios and tech companies released projects that showcased what present-day AI is capable of onscreen. Though many of them were reminders of how […]&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky</guid>
-      <pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Public’s new trading platform is built around AI</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform</link>
-      <description>&lt;p&gt;AI | The Verge · score 0.48&lt;/p&gt;&lt;p&gt;The digital brokerage Public is launching the waitlist for a new trading platform with AI capabilities built in. The platform, called Public Pro, allows traders to speak to an AI assistant to pull up stocks and surface trend indicators, as well as to create custom trading tools. In an example shared by Public, traders could […]&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform</guid>
-      <pubDate>Tue, 15 Dec 2026 16:03:16 +0000</pubDate>
     </item>
     <item>
       <title>AI is getting smarter — and better at hiding what it’s up to</title>
@@ -38,25 +38,18 @@
       <pubDate>Tue, 15 Dec 2026 19:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots</link>
-      <description>&lt;p&gt;AI | The Verge · score 0.47&lt;/p&gt;&lt;p&gt;The Wikimedia Foundation, the nonprofit that hosts Wikipedia, said in a blog post that price hikes from the ongoing shortage of RAM and other components have tripled its hardware costs over the past year. Its hardware purchases now cost $13 million annually, up from $4 to $5 million in previous years, on top of its […]&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots</guid>
-      <pubDate>Tue, 15 Dec 2026 16:46:04 +0000</pubDate>
-    </item>
-    <item>
-      <title>Former Microsoft exec Joe Belfiore is back with a new AI app</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch</link>
-      <description>&lt;p&gt;AI | The Verge · score 0.42&lt;/p&gt;&lt;p&gt;There&amp;#x27;s a new AI chat app on the scene - but it&amp;#x27;s not trying to fully replace ChatGPT, Claude, Copilot, or Gemini. Instead, Galileo, an experimental app developed by former Microsoft executive Joe Belfiore and his son Alexander, aims to connect chats scattered across platforms, creating a database of information that you can draw from […]&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch</guid>
-      <pubDate>Tue, 15 Dec 2026 16:30:00 +0000</pubDate>
-    </item>
-    <item>
       <title>NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs</title>
       <link>https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model</link>
       <description>&lt;p&gt;Hugging Face - Blog · score 0.41&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
       <guid isPermaLink="true">https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model</guid>
       <pubDate>Tue, 15 Dec 2026 18:00:53 +0000</pubDate>
+    </item>
+    <item>
+      <title>AI shopping is glitchy, messy, and maybe great for business</title>
+      <link>https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism</link>
+      <description>&lt;p&gt;AI | The Verge · score 0.41&lt;/p&gt;&lt;p&gt;The spirit of enterprise was alive and well in September 1916 at a new grocery store in Memphis, Tennessee. There, at the opening of the first Piggly Wiggly, a novel way to shop was introduced: Customers walked the aisles, inspected the store&amp;#x27;s offerings, and selected and grabbed their own groceries. Until then, grocery shopping as […]&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism</guid>
+      <pubDate>Wed, 16 Dec 2026 12:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Quoting Sarah Drasner</title>
@@ -73,6 +66,13 @@
       <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>ChatGPT’s Skydive is a wild vision of the AI computer future</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on</link>
+      <description>&lt;p&gt;AI | The Verge · score 0.36&lt;/p&gt;&lt;p&gt;I&amp;#x27;m usually averse to talking to technology when a reasonable alternative exists. But having used ChatGPT&amp;#x27;s Skydive voice control mode for a bit, I&amp;#x27;m completely rethinking that stance. It&amp;#x27;s quick and almost eerie how good it is - and best of all, it&amp;#x27;s a silent partner. Skydive is part of ChatGPT&amp;#x27;s desktop app, and it&amp;#x27;s […]&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on</guid>
+      <pubDate>Wed, 16 Dec 2026 13:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid open-models’ regulatory uncertainty</title>
       <link>https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek</link>
       <description>&lt;p&gt;Interconnects AI · score 0.34&lt;/p&gt;&lt;p&gt;The (American) frontier also moves with the release of Kimi K3.1 Pro, Inkling-Small and Amazon Ergo&lt;/p&gt;</description>
@@ -80,18 +80,18 @@
       <pubDate>Mon, 14 Dec 2026 13:46:03 +0000</pubDate>
     </item>
     <item>
-      <title>GPT-6.3 Astra is a beast at video creation and 3D modeling</title>
-      <link>https://simonwillison.net/2026/Dec/13/astra-is-a-beast/</link>
-      <description>&lt;p&gt;Simon Willison&amp;#x27;s Weblog · score 0.31&lt;/p&gt;&lt;p&gt;It&amp;#x27;s only been generally available for about 48 hours, but it&amp;#x27;s quickly becoming apparent that one of the most impressive capabilities of OpenAI&amp;#x27;s new GPT-6.3 Astra is its talent for 2D and 3D animation and modeling. I&amp;#x27;ll share some of my own experiments and dig into how it achieved these results. 2D animated AI mega-slop Matthew Berman shared his result for the prompt &amp;quot;Make the most AI-slop video you possibly can&amp;quot;. I couldn&amp;#x27;t resist trying that exact prompt myself. I ran it using the ChatGPT iOS app, in a fresh &amp;quot;Work&amp;quot; session using GPT-6.3 Astra Ultra. Here&amp;#x27;s the resulting abomination: Astra…&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/13/astra-is-a-beast/</guid>
-      <pubDate>Sun, 13 Dec 2026 22:16:51 +0000</pubDate>
+      <title>Google scraps plan to force schools to allow AI summaries to use search</title>
+      <link>https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc</link>
+      <description>&lt;p&gt;AI | The Verge · score 0.33&lt;/p&gt;&lt;p&gt;Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On Wednesday, Google VP and General Manager of Education Chris Phillips wrote in a blog post that Google would soon let school administrators &amp;quot;choose a version of Search that does not have […]&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc</guid>
+      <pubDate>Wed, 16 Dec 2026 18:20:59 +0000</pubDate>
     </item>
     <item>
-      <title>shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)</title>
-      <link>https://simonwillison.net/2026/Dec/13/shot-scraper-video/</link>
-      <description>&lt;p&gt;Simon Willison&amp;#x27;s Weblog · score 0.30&lt;/p&gt;&lt;p&gt;shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13) Earlier this year I added the shot-scraper video command to my shot-scraper CLI tool for taking screenshots and interacting with web pages from the terminal. shot-scraper video uses a YAML format to describe a sequence of actions to be taken against a website while recording a video. The format is designed to be easy for agents to write, after first reading the shot-scraper video --help output to learn the syntax. Tags: youtube , shot-scraper , coding-agents&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/13/shot-scraper-video/</guid>
-      <pubDate>Sun, 13 Dec 2026 23:45:15 +0000</pubDate>
+      <title>Photoshop and Lightroom will let you disable generative AI</title>
+      <link>https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai</link>
+      <description>&lt;p&gt;AI | The Verge · score 0.32&lt;/p&gt;&lt;p&gt;After increasingly cramming generative AI into its Creative Cloud apps, Adobe is now giving users the ability to block them entirely. The company is introducing a new setting that turns off &amp;quot;all generative AI features in Creative Cloud&amp;quot; starting with Photoshop and Lightroom, in response to requests from creatives who want more control and transparency […]&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai</guid>
+      <pubDate>Wed, 16 Dec 2026 15:45:27 +0000</pubDate>
     </item>
   </channel>
 </rss>
