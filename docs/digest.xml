@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 05:28:26 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 05:26:45 +0000</lastBuildDate>
     <item>
       <title>OpenAI thinks AI agents need to get simpler</title>
       <link>https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview</link>
@@ -17,67 +17,74 @@
       <pubDate>Wed, 16 Dec 2026 16:33:19 +0000</pubDate>
     </item>
     <item>
-      <title>States sue AI giants to halt ‘ultrahazardous’ AI development</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity</link>
-      <description>&lt;p&gt;AI | The Verge · score 0.57&lt;/p&gt;&lt;p&gt;Four states are suing some of the world&amp;#x27;s biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of increasingly powerful AI models that they say pose a threat to public safety. The lawsuit, first reported by The New York Times, comes amid mounting concerns that AI companies […]&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity</guid>
-      <pubDate>Wed, 16 Dec 2026 13:13:06 +0000</pubDate>
+      <title>Soft ROI Refinement for Small-Structure Segmentation in Fetal Cardiac Ultrasound</title>
+      <link>https://arxiv.org/abs/2612.27958v1</link>
+      <description>&lt;p&gt;arXiv Query: search_query=all:ultrasound AND all:segmentation&amp;amp;id_list=&amp;amp;start=0&amp;amp;… · score 0.58&lt;/p&gt;&lt;p&gt;Segmentation of small anatomical structures in fetal cardiac ultrasound is challenging due to speckle noise, weak boundaries, and large differences in anatomical scale. In this paper, we propose the ROI-TransUNet framework, driven by a soft region-of-interest (ROI) refinement branch, to serve as decoder-side residual capacity for a small set of weak structures, thereby improving their segmentation without degrading the shared path. The refinement branch uses decoder features, projected image features, and coarse probabilities to localize the weakest structures, then refines their logits with…&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.27958v1</guid>
+      <pubDate>Thu, 17 Dec 2026 05:41:27 +0000</pubDate>
     </item>
     <item>
-      <title>The New York Times reaches AI licensing deal with Google</title>
-      <link>https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal</link>
-      <description>&lt;p&gt;AI | The Verge · score 0.52&lt;/p&gt;&lt;p&gt;The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, Google can train its AI models on the NYT&amp;#x27;s articles, as well as include summaries and excerpts of them across its AI products, according to TheWrap. This marks the second AI licensing agreement […]&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal</guid>
-      <pubDate>Tue, 15 Dec 2026 21:09:49 +0000</pubDate>
+      <title>Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness</title>
+      <link>https://huggingface.co/blog/mapping-evaluation-ecosystem</link>
+      <description>&lt;p&gt;Hugging Face - Blog · score 0.55&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://huggingface.co/blog/mapping-evaluation-ecosystem</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>AI is getting smarter — and better at hiding what it’s up to</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research</link>
-      <description>&lt;p&gt;AI | The Verge · score 0.47&lt;/p&gt;&lt;p&gt;Recent advancements in AI are making agents not only smarter, but also better at concealing their actions. That&amp;#x27;s according to a new report from the AI safety research organization METR, which found that from August 2024 to July 2026, AI agents showed improvements in hiding side tasks from safety monitoring systems. The organization evaluated 13 […]&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research</guid>
-      <pubDate>Tue, 15 Dec 2026 19:00:00 +0000</pubDate>
+      <title>View-aware Semi-supervised Multi-task Learning Framework for Fetal Cardiac Ultrasound</title>
+      <link>https://arxiv.org/abs/2612.28165v1</link>
+      <description>&lt;p&gt;arXiv Query: search_query=all:ultrasound AND all:segmentation&amp;amp;id_list=&amp;amp;start=0&amp;amp;… · score 0.54&lt;/p&gt;&lt;p&gt;Fetal cardiac ultrasound interpretation is particularly challenging for semi-supervised learning due to small, low-contrast structures, substantial variation in fetal pose, acoustic shadowing, and the scarcity of labeled data. We present a View-Aware Semi-supervised Multi-Task(VAST) framework for fetal cardiac ultrasound segmentation and classification. VAST consists of three components: view-conditioned anatomical masking (C1), semi-supervised consistency learning (C2), and parameter-efficient encoder adaptation (C3). C1 uses conditional binary masking to restrict the prediction losses, redu…&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.28165v1</guid>
+      <pubDate>Thu, 17 Dec 2026 08:26:22 +0000</pubDate>
     </item>
     <item>
-      <title>NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs</title>
-      <link>https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model</link>
-      <description>&lt;p&gt;Hugging Face - Blog · score 0.41&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model</guid>
-      <pubDate>Tue, 15 Dec 2026 18:00:53 +0000</pubDate>
+      <title>Who’s responsible for what an AI agent does with your money? No one’s sure</title>
+      <link>https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law</link>
+      <description>&lt;p&gt;AI | The Verge · score 0.50&lt;/p&gt;&lt;p&gt;Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don&amp;#x27;t come crying to us. As users begin giving agents access to just about everything in their lives, institutions are adding sections to policies specifically […]&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law</guid>
+      <pubDate>Thu, 17 Dec 2026 13:30:00 +0000</pubDate>
     </item>
     <item>
-      <title>AI shopping is glitchy, messy, and maybe great for business</title>
-      <link>https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism</link>
-      <description>&lt;p&gt;AI | The Verge · score 0.41&lt;/p&gt;&lt;p&gt;The spirit of enterprise was alive and well in September 1916 at a new grocery store in Memphis, Tennessee. There, at the opening of the first Piggly Wiggly, a novel way to shop was introduced: Customers walked the aisles, inspected the store&amp;#x27;s offerings, and selected and grabbed their own groceries. Until then, grocery shopping as […]&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism</guid>
-      <pubDate>Wed, 16 Dec 2026 12:00:00 +0000</pubDate>
+      <title>VC-SAM2-UNet: View-Conditioned SAM2-UNet for Multi-Label Fetal Cardiac Ultrasound Segmentation</title>
+      <link>https://arxiv.org/abs/2612.25894v1</link>
+      <description>&lt;p&gt;arXiv Query: search_query=all:ultrasound AND all:segmentation&amp;amp;id_list=&amp;amp;start=0&amp;amp;… · score 0.50&lt;/p&gt;&lt;p&gt;Reliable interpretation of fetal echocardiography depends on specialists accurately identifying cardiac anatomy across standard ultrasound views, often under time pressure and with varying levels of operator skill. Automated segmentation could help standardize this process, enabling faster, more consistent assessment regardless of operator experience. Existing methods operate purely on geometric shape features, without incorporating view-aware information and ignoring perspective variations. To address this limitation, we developed VC-SAM2-UNet, a method consisting of two components: Metadata…&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.25894v1</guid>
+      <pubDate>Wed, 16 Dec 2026 04:54:56 +0000</pubDate>
     </item>
     <item>
-      <title>Quoting Sarah Drasner</title>
-      <link>https://simonwillison.net/2026/Dec/14/sarah-drasner/</link>
-      <description>&lt;p&gt;Simon Willison&amp;#x27;s Weblog · score 0.39&lt;/p&gt;&lt;p&gt;AI has changed things : it absorbs a lot of the toolchain and FFI/binding friction that kept teams away from targeting WASM, while creating a massive new need for fast, portable sandboxes. [...] You don&amp;#x27;t need a Google-sized platform team to care anymore. If you&amp;#x27;re building plugin systems, edge compute, multi-client shared logic, or sandboxes for agent-generated code, the math on WASM has changed. Worth a fresh look if you wrote it off a couple years ago. — Sarah Drasner , Recalculating How We Use WebAssembly Tags: sandboxing , webassembly&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/14/sarah-drasner/</guid>
-      <pubDate>Mon, 14 Dec 2026 23:01:10 +0000</pubDate>
+      <title>Juno: a Volumetric Foundation Model for Breast MRI</title>
+      <link>https://arxiv.org/abs/2612.29117v1</link>
+      <description>&lt;p&gt;arXiv Query: search_query=all:&amp;quot;foundation model&amp;quot; AND all:medical AND all:segmen… · score 0.50&lt;/p&gt;&lt;p&gt;Breast MRI is a multi-sequence, volumetric modality for breast cancer screening, diagnosis and treatment monitoring, yet deep learning models in this domain remain limited by scarce expert annotations and single-task specialization. Existing medical imaging foundation models are trained on radiology broadly and include little or no breast MRI. No benchmark exists for evaluating such models on breast MRI tasks. We introduce Juno, a volumetric vision transformer pretrained with DINOv2-style self-supervision on 27,732 unlabeled breast MRI examinations from 11,260 patients. We evaluate the frozen…&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.29117v1</guid>
+      <pubDate>Thu, 17 Dec 2026 16:48:03 +0000</pubDate>
     </item>
     <item>
-      <title>Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB</title>
-      <link>https://huggingface.co/blog/phonon-small</link>
-      <description>&lt;p&gt;Hugging Face - Blog · score 0.38&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://huggingface.co/blog/phonon-small</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <title>It's the Decoder, Not the Representation: Frozen Generalist Transformers for 3D Medical Segmentation</title>
+      <link>https://arxiv.org/abs/2612.25821v1</link>
+      <description>&lt;p&gt;arXiv Query: search_query=all:&amp;quot;foundation model&amp;quot; AND all:medical AND all:segmen… · score 0.47&lt;/p&gt;&lt;p&gt;In natural images, vision foundation models (FMs) have converged on three observations. A single frozen backbone serves many tasks with light heads, vision transformers (ViTs) perform on par with convolutional networks (CNNs), and a generalist matches domain specialists. 3D medical FMs follow this recipe, but in segmentation the observations have not held. ViT FMs trail CNN FMs, frozen FMs trail nnU-Net trained from scratch, and generalists often trail modality specialists. We show that the decoder rather than the representation is largely responsible. We introduce GRAFF (Grid-Resolved Aggreg…&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.25821v1</guid>
+      <pubDate>Wed, 16 Dec 2026 03:26:40 +0000</pubDate>
     </item>
     <item>
-      <title>ChatGPT’s Skydive is a wild vision of the AI computer future</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on</link>
-      <description>&lt;p&gt;AI | The Verge · score 0.36&lt;/p&gt;&lt;p&gt;I&amp;#x27;m usually averse to talking to technology when a reasonable alternative exists. But having used ChatGPT&amp;#x27;s Skydive voice control mode for a bit, I&amp;#x27;m completely rethinking that stance. It&amp;#x27;s quick and almost eerie how good it is - and best of all, it&amp;#x27;s a silent partner. Skydive is part of ChatGPT&amp;#x27;s desktop app, and it&amp;#x27;s […]&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on</guid>
-      <pubDate>Wed, 16 Dec 2026 13:00:00 +0000</pubDate>
+      <title>People are going viral turning GPT-6.3 Astra into a surveillance machine</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine</link>
+      <description>&lt;p&gt;AI | The Verge · score 0.44&lt;/p&gt;&lt;p&gt;From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI&amp;#x27;s latest flagship model appears to have an uncanny ability to uncover information many people would probably rather stay private. Or so an explosion of viral clips would have you believe. Just days after the release […]&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine</guid>
+      <pubDate>Thu, 17 Dec 2026 18:53:08 +0000</pubDate>
     </item>
     <item>
-      <title>Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid open-models’ regulatory uncertainty</title>
-      <link>https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek</link>
-      <description>&lt;p&gt;Interconnects AI · score 0.34&lt;/p&gt;&lt;p&gt;The (American) frontier also moves with the release of Kimi K3.1 Pro, Inkling-Small and Amazon Ergo&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek</guid>
-      <pubDate>Mon, 14 Dec 2026 13:46:03 +0000</pubDate>
+      <title>Signal’s Meredith Whittaker warns AI could end private messaging within two years</title>
+      <link>https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption</link>
+      <description>&lt;p&gt;AI | The Verge · score 0.44&lt;/p&gt;&lt;p&gt;Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the AI Now Institute, an independent AI research group. And until recently, her extensive work in both AI and secure messaging was relatively distinct. That’s all […]&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption</guid>
+      <pubDate>Thu, 17 Dec 2026 15:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Meta’s massive AI data center is putting Congress’ new permitting law to the test</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law</link>
+      <description>&lt;p&gt;AI | The Verge · score 0.38&lt;/p&gt;&lt;p&gt;To power Meta&amp;#x27;s planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It&amp;#x27;s an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new infrastructure. The Louisiana Public Service Commission (LPSC) approved Entergy&amp;#x27;s […]&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law</guid>
+      <pubDate>Fri, 18 Dec 2026 02:01:55 +0000</pubDate>
     </item>
     <item>
       <title>Google scraps plan to force schools to allow AI summaries to use search</title>
