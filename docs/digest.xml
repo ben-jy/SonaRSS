@@ -8,14 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 05:26:45 +0000</lastBuildDate>
-    <item>
-      <title>OpenAI thinks AI agents need to get simpler</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview</link>
-      <description>&lt;p&gt;AI | The Verge · score 0.69&lt;/p&gt;&lt;p&gt;Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech&amp;#x27;s development: There was the year of ideation, the year of experimentation, the year of deployment, and - most recently - the year of actually becoming able to handle real-world tasks. Thibault Sottiaux, OpenAI&amp;#x27;s head of […]&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview</guid>
-      <pubDate>Wed, 16 Dec 2026 16:33:19 +0000</pubDate>
-    </item>
+    <lastBuildDate>Sat, 19 Dec 2026 05:27:25 +0000</lastBuildDate>
     <item>
       <title>Soft ROI Refinement for Small-Structure Segmentation in Fetal Cardiac Ultrasound</title>
       <link>https://arxiv.org/abs/2612.27958v1</link>
@@ -45,13 +38,6 @@
       <pubDate>Thu, 17 Dec 2026 13:30:00 +0000</pubDate>
     </item>
     <item>
-      <title>VC-SAM2-UNet: View-Conditioned SAM2-UNet for Multi-Label Fetal Cardiac Ultrasound Segmentation</title>
-      <link>https://arxiv.org/abs/2612.25894v1</link>
-      <description>&lt;p&gt;arXiv Query: search_query=all:ultrasound AND all:segmentation&amp;amp;id_list=&amp;amp;start=0&amp;amp;… · score 0.50&lt;/p&gt;&lt;p&gt;Reliable interpretation of fetal echocardiography depends on specialists accurately identifying cardiac anatomy across standard ultrasound views, often under time pressure and with varying levels of operator skill. Automated segmentation could help standardize this process, enabling faster, more consistent assessment regardless of operator experience. Existing methods operate purely on geometric shape features, without incorporating view-aware information and ignoring perspective variations. To address this limitation, we developed VC-SAM2-UNet, a method consisting of two components: Metadata…&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.25894v1</guid>
-      <pubDate>Wed, 16 Dec 2026 04:54:56 +0000</pubDate>
-    </item>
-    <item>
       <title>Juno: a Volumetric Foundation Model for Breast MRI</title>
       <link>https://arxiv.org/abs/2612.29117v1</link>
       <description>&lt;p&gt;arXiv Query: search_query=all:&amp;quot;foundation model&amp;quot; AND all:medical AND all:segmen… · score 0.50&lt;/p&gt;&lt;p&gt;Breast MRI is a multi-sequence, volumetric modality for breast cancer screening, diagnosis and treatment monitoring, yet deep learning models in this domain remain limited by scarce expert annotations and single-task specialization. Existing medical imaging foundation models are trained on radiology broadly and include little or no breast MRI. No benchmark exists for evaluating such models on breast MRI tasks. We introduce Juno, a volumetric vision transformer pretrained with DINOv2-style self-supervision on 27,732 unlabeled breast MRI examinations from 11,260 patients. We evaluate the frozen…&lt;/p&gt;</description>
@@ -59,11 +45,18 @@
       <pubDate>Thu, 17 Dec 2026 16:48:03 +0000</pubDate>
     </item>
     <item>
-      <title>It's the Decoder, Not the Representation: Frozen Generalist Transformers for 3D Medical Segmentation</title>
-      <link>https://arxiv.org/abs/2612.25821v1</link>
-      <description>&lt;p&gt;arXiv Query: search_query=all:&amp;quot;foundation model&amp;quot; AND all:medical AND all:segmen… · score 0.47&lt;/p&gt;&lt;p&gt;In natural images, vision foundation models (FMs) have converged on three observations. A single frozen backbone serves many tasks with light heads, vision transformers (ViTs) perform on par with convolutional networks (CNNs), and a generalist matches domain specialists. 3D medical FMs follow this recipe, but in segmentation the observations have not held. ViT FMs trail CNN FMs, frozen FMs trail nnU-Net trained from scratch, and generalists often trail modality specialists. We show that the decoder rather than the representation is largely responsible. We introduce GRAFF (Grid-Resolved Aggreg…&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.25821v1</guid>
-      <pubDate>Wed, 16 Dec 2026 03:26:40 +0000</pubDate>
+      <title>Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses</link>
+      <description>&lt;p&gt;AI | The Verge · score 0.48&lt;/p&gt;&lt;p&gt;Anthropic says its Claude AI agents have generated &amp;quot;tens of thousands&amp;quot; of potential discoveries in biology. Now, the company needs human scientists to help test Claude&amp;#x27;s &amp;quot;conjectures&amp;quot; out in the real world, and is offering up to $100 million in grants to encourage them to do so. In a blog post published Thursday, the AI […]&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses</guid>
+      <pubDate>Fri, 18 Dec 2026 13:00:03 +0000</pubDate>
+    </item>
+    <item>
+      <title>The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level</title>
+      <link>https://huggingface.co/blog/qwen4-harness-adapters</link>
+      <description>&lt;p&gt;Hugging Face - Blog · score 0.47&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://huggingface.co/blog/qwen4-harness-adapters</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>People are going viral turning GPT-6.3 Astra into a surveillance machine</title>
@@ -80,6 +73,13 @@
       <pubDate>Thu, 17 Dec 2026 15:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>Quoting Hang Xu</title>
+      <link>https://simonwillison.net/2026/Dec/18/hang-xu/</link>
+      <description>&lt;p&gt;Simon Willison&amp;#x27;s Weblog · score 0.40&lt;/p&gt;&lt;p&gt;Unlike previous methods of building products from simple MVPs to big and complex products, Al design tools go broad and complex first, thus requiring the designer to actively scale it back down. [...] Instead of deciding what to build, designers will make decisions on which features generated by the Al tool to remove. Designers ironically will become de-constructors instead of &amp;#x27;builders&amp;#x27;. — Hang Xu , with the perfect illustration of working with coding agents Tags: coding-agents , llms , ai , generative-ai&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/18/hang-xu/</guid>
+      <pubDate>Fri, 18 Dec 2026 08:03:51 +0000</pubDate>
+    </item>
+    <item>
       <title>Meta’s massive AI data center is putting Congress’ new permitting law to the test</title>
       <link>https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law</link>
       <description>&lt;p&gt;AI | The Verge · score 0.38&lt;/p&gt;&lt;p&gt;To power Meta&amp;#x27;s planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It&amp;#x27;s an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new infrastructure. The Louisiana Public Service Commission (LPSC) approved Entergy&amp;#x27;s […]&lt;/p&gt;</description>
@@ -87,18 +87,11 @@
       <pubDate>Fri, 18 Dec 2026 02:01:55 +0000</pubDate>
     </item>
     <item>
-      <title>Google scraps plan to force schools to allow AI summaries to use search</title>
-      <link>https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc</link>
-      <description>&lt;p&gt;AI | The Verge · score 0.33&lt;/p&gt;&lt;p&gt;Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On Wednesday, Google VP and General Manager of Education Chris Phillips wrote in a blog post that Google would soon let school administrators &amp;quot;choose a version of Search that does not have […]&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc</guid>
-      <pubDate>Wed, 16 Dec 2026 18:20:59 +0000</pubDate>
-    </item>
-    <item>
-      <title>Photoshop and Lightroom will let you disable generative AI</title>
-      <link>https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai</link>
-      <description>&lt;p&gt;AI | The Verge · score 0.32&lt;/p&gt;&lt;p&gt;After increasingly cramming generative AI into its Creative Cloud apps, Adobe is now giving users the ability to block them entirely. The company is introducing a new setting that turns off &amp;quot;all generative AI features in Creative Cloud&amp;quot; starting with Photoshop and Lightroom, in response to requests from creatives who want more control and transparency […]&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai</guid>
-      <pubDate>Wed, 16 Dec 2026 15:45:27 +0000</pubDate>
+      <title>ChatGPT’s Skydive voice control is now on Windows</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control</link>
+      <description>&lt;p&gt;AI | The Verge · score 0.36&lt;/p&gt;&lt;p&gt;OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it&amp;#x27;s now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at […]&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control</guid>
+      <pubDate>Fri, 18 Dec 2026 23:04:08 +0000</pubDate>
     </item>
   </channel>
 </rss>
