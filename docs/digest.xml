@@ -8,20 +8,13 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Sat, 19 Dec 2026 05:27:25 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 05:26:48 +0000</lastBuildDate>
     <item>
       <title>Soft ROI Refinement for Small-Structure Segmentation in Fetal Cardiac Ultrasound</title>
       <link>https://arxiv.org/abs/2612.27958v1</link>
       <description>&lt;p&gt;arXiv Query: search_query=all:ultrasound AND all:segmentation&amp;amp;id_list=&amp;amp;start=0&amp;amp;… · score 0.58&lt;/p&gt;&lt;p&gt;Segmentation of small anatomical structures in fetal cardiac ultrasound is challenging due to speckle noise, weak boundaries, and large differences in anatomical scale. In this paper, we propose the ROI-TransUNet framework, driven by a soft region-of-interest (ROI) refinement branch, to serve as decoder-side residual capacity for a small set of weak structures, thereby improving their segmentation without degrading the shared path. The refinement branch uses decoder features, projected image features, and coarse probabilities to localize the weakest structures, then refines their logits with…&lt;/p&gt;</description>
       <guid isPermaLink="true">https://arxiv.org/abs/2612.27958v1</guid>
       <pubDate>Thu, 17 Dec 2026 05:41:27 +0000</pubDate>
-    </item>
-    <item>
-      <title>Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness</title>
-      <link>https://huggingface.co/blog/mapping-evaluation-ecosystem</link>
-      <description>&lt;p&gt;Hugging Face - Blog · score 0.55&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://huggingface.co/blog/mapping-evaluation-ecosystem</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>View-aware Semi-supervised Multi-task Learning Framework for Fetal Cardiac Ultrasound</title>
@@ -31,11 +24,11 @@
       <pubDate>Thu, 17 Dec 2026 08:26:22 +0000</pubDate>
     </item>
     <item>
-      <title>Who’s responsible for what an AI agent does with your money? No one’s sure</title>
-      <link>https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law</link>
-      <description>&lt;p&gt;AI | The Verge · score 0.50&lt;/p&gt;&lt;p&gt;Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don&amp;#x27;t come crying to us. As users begin giving agents access to just about everything in their lives, institutions are adding sections to policies specifically […]&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law</guid>
-      <pubDate>Thu, 17 Dec 2026 13:30:00 +0000</pubDate>
+      <title>The year AI got better, and the backlash got worse</title>
+      <link>https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review</link>
+      <description>&lt;p&gt;AI | The Verge · score 0.51&lt;/p&gt;&lt;p&gt;Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got […]&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review</guid>
+      <pubDate>Sat, 19 Dec 2026 15:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Juno: a Volumetric Foundation Model for Breast MRI</title>
@@ -52,6 +45,20 @@
       <pubDate>Fri, 18 Dec 2026 13:00:03 +0000</pubDate>
     </item>
     <item>
+      <title>Anthropic’s guardrails against open science will rapidly increase AI risk</title>
+      <link>https://www.interconnects.ai/p/anthropics-guardrails-against-open</link>
+      <description>&lt;p&gt;Interconnects AI · score 0.48&lt;/p&gt;&lt;p&gt;Dear Anthropic: Knowledge in your hands isn’t safer than knowledge in ours. Safety is a problem you cannot solve on your own.&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://www.interconnects.ai/p/anthropics-guardrails-against-open</guid>
+      <pubDate>Sat, 19 Dec 2026 14:24:43 +0000</pubDate>
+    </item>
+    <item>
+      <title>Quoting Maciej Cegłowski</title>
+      <link>https://simonwillison.net/2026/Dec/19/maciej-ceglowski/</link>
+      <description>&lt;p&gt;Simon Willison&amp;#x27;s Weblog · score 0.48&lt;/p&gt;&lt;p&gt;There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology, while participants in the humanities and social sciences were more inclined to dismiss AI as an overhyped engine for turning mass copyright violations into bad student writing. It was hard to argue across this code/text divide without sounding condescending or like a cult member. — Maciej Cegłowski , Notes From Atop the AI Summit Tags:…&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/19/maciej-ceglowski/</guid>
+      <pubDate>Sat, 19 Dec 2026 21:53:24 +0000</pubDate>
+    </item>
+    <item>
       <title>The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level</title>
       <link>https://huggingface.co/blog/qwen4-harness-adapters</link>
       <description>&lt;p&gt;Hugging Face - Blog · score 0.47&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
@@ -66,11 +73,11 @@
       <pubDate>Thu, 17 Dec 2026 18:53:08 +0000</pubDate>
     </item>
     <item>
-      <title>Signal’s Meredith Whittaker warns AI could end private messaging within two years</title>
-      <link>https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption</link>
-      <description>&lt;p&gt;AI | The Verge · score 0.44&lt;/p&gt;&lt;p&gt;Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the AI Now Institute, an independent AI research group. And until recently, her extensive work in both AI and secure messaging was relatively distinct. That’s all […]&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption</guid>
-      <pubDate>Thu, 17 Dec 2026 15:00:00 +0000</pubDate>
+      <title>Of course AI can’t make GTA VI</title>
+      <link>https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games</link>
+      <description>&lt;p&gt;AI | The Verge · score 0.42&lt;/p&gt;&lt;p&gt;The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make it […]&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games</guid>
+      <pubDate>Sat, 19 Dec 2026 14:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Quoting Hang Xu</title>
