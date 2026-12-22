@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 05:30:26 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 05:29:37 +0000</lastBuildDate>
     <item>
       <title>OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics</title>
       <link>https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem</link>
@@ -24,18 +24,18 @@
       <pubDate>Mon, 21 Dec 2026 02:03:04 +0000</pubDate>
     </item>
     <item>
+      <title>When we look at AI all we see is ourselves</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know</link>
+      <description>&lt;p&gt;AI | The Verge · score 0.54&lt;/p&gt;&lt;p&gt;Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; why Dario Amodei and Sam Altman imagine a god-machine that, not coincidentally, makes them the most powerful men on Earth; why Jensen Huang insists selling Nvidia chips […]&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know</guid>
+      <pubDate>Mon, 21 Dec 2026 12:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>The year AI got better, and the backlash got worse</title>
       <link>https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review</link>
       <description>&lt;p&gt;AI | The Verge · score 0.51&lt;/p&gt;&lt;p&gt;Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got […]&lt;/p&gt;</description>
       <guid isPermaLink="true">https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review</guid>
       <pubDate>Sat, 19 Dec 2026 15:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses</link>
-      <description>&lt;p&gt;AI | The Verge · score 0.48&lt;/p&gt;&lt;p&gt;Anthropic says its Claude AI agents have generated &amp;quot;tens of thousands&amp;quot; of potential discoveries in biology. Now, the company needs human scientists to help test Claude&amp;#x27;s &amp;quot;conjectures&amp;quot; out in the real world, and is offering up to $100 million in grants to encourage them to do so. In a blog post published Thursday, the AI […]&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses</guid>
-      <pubDate>Fri, 18 Dec 2026 13:00:03 +0000</pubDate>
     </item>
     <item>
       <title>Anthropic’s guardrails against open science will rapidly increase AI risk</title>
@@ -52,11 +52,18 @@
       <pubDate>Sat, 19 Dec 2026 21:53:24 +0000</pubDate>
     </item>
     <item>
-      <title>Solving 3D Brain MRI Tasks Out of the Box with a Frozen Multimodal Language Model</title>
-      <link>https://arxiv.org/abs/2612.30321v1</link>
-      <description>&lt;p&gt;arXiv Query: search_query=all:&amp;quot;foundation model&amp;quot; AND all:medical AND all:segmen… · score 0.44&lt;/p&gt;&lt;p&gt;We show that a frozen generalist multimodal language model (e.g., GPT) can solve 3D brain MRI segmentation and classification out of the box, without task-specific training, labeled examples, or external medical predictors. Rather than predicting voxel maps or diagnoses directly from raw images, we give the model a 3D volume and a Python interpreter inside a simple offline sandbox, where it inspects 2D slices, writes and executes classical 3D image-processing code, and visually checks its outputs. In effect, it solves each scan by synthesizing a case-specific analysis program at test time. Ac…&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.30321v1</guid>
-      <pubDate>Fri, 18 Dec 2026 08:55:05 +0000</pubDate>
+      <title>Instinct is the first AI agent given access to Amazon listings</title>
+      <link>https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration</link>
+      <description>&lt;p&gt;AI | The Verge · score 0.46&lt;/p&gt;&lt;p&gt;Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offer an approved Amazon shopping integration, after Amazon blocked other agents from shopping on its platform, including Meta&amp;#x27;s Muse. It&amp;#x27;s a significant achievement for Instinct, which […]&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration</guid>
+      <pubDate>Mon, 21 Dec 2026 14:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Anthropic debuts new models with controversial restrictions on AI research</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions</link>
+      <description>&lt;p&gt;AI | The Verge · score 0.44&lt;/p&gt;&lt;p&gt;On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as &amp;quot;smarter models for everyday coding and professional work.&amp;quot; But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its models from helping with more forms of AI research than […]&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions</guid>
+      <pubDate>Mon, 21 Dec 2026 19:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Of course AI can’t make GTA VI</title>
@@ -66,18 +73,25 @@
       <pubDate>Sat, 19 Dec 2026 14:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Quoting Hang Xu</title>
-      <link>https://simonwillison.net/2026/Dec/18/hang-xu/</link>
-      <description>&lt;p&gt;Simon Willison&amp;#x27;s Weblog · score 0.40&lt;/p&gt;&lt;p&gt;Unlike previous methods of building products from simple MVPs to big and complex products, Al design tools go broad and complex first, thus requiring the designer to actively scale it back down. [...] Instead of deciding what to build, designers will make decisions on which features generated by the Al tool to remove. Designers ironically will become de-constructors instead of &amp;#x27;builders&amp;#x27;. — Hang Xu , with the perfect illustration of working with coding agents Tags: coding-agents , llms , ai , generative-ai&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/18/hang-xu/</guid>
-      <pubDate>Fri, 18 Dec 2026 08:03:51 +0000</pubDate>
+      <title>Quoting Artificial Analysis</title>
+      <link>https://simonwillison.net/2026/Dec/21/artificial-analysis/</link>
+      <description>&lt;p&gt;Simon Willison&amp;#x27;s Weblog · score 0.40&lt;/p&gt;&lt;p&gt;Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task versus Fable 5.2 Claude Opus 5.6 (max) scores 65 on the Intelligence Index, up 3 points from the previous top-scorer Fable 5.2 and up 10 points from Opus 5.5. It is strong at every effort level: Opus 5.6 (low) scores higher than Opus 5.5 (max) (59 vs. 55). — Artificial Analysis Tags: anthropic , claude , artificial-analysis , llm-pricing , generative-ai , ai , llms&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/21/artificial-analysis/</guid>
+      <pubDate>Mon, 21 Dec 2026 23:59:32 +0000</pubDate>
     </item>
     <item>
-      <title>ChatGPT’s Skydive voice control is now on Windows</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control</link>
-      <description>&lt;p&gt;AI | The Verge · score 0.36&lt;/p&gt;&lt;p&gt;OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it&amp;#x27;s now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at […]&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control</guid>
-      <pubDate>Fri, 18 Dec 2026 23:04:08 +0000</pubDate>
+      <title>Is It Still Worth Learning to Code in the Age of AI?</title>
+      <link>https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42</link>
+      <description>&lt;p&gt;Ahead of AI · score 0.38&lt;/p&gt;&lt;p&gt;I was recently a guest at a book club that was reading my book Build a Reasoning Model (From Scratch). One of the readers asked me, “Is it still worth learning to code?”&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42</guid>
+      <pubDate>Mon, 21 Dec 2026 23:10:40 +0000</pubDate>
+    </item>
+    <item>
+      <title>Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI</title>
+      <link>https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic</link>
+      <description>&lt;p&gt;AI | The Verge · score 0.36&lt;/p&gt;&lt;p&gt;This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel’s show about big ideas and other problems. I’m Greg Ott, supervising producer of the program, joined of course by Nick Statt, our intrepid senior producer here on the show, and our guest today, Nilay Patel, the […]&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic</guid>
+      <pubDate>Mon, 21 Dec 2026 15:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
