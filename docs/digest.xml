@@ -8,14 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 05:29:37 +0000</lastBuildDate>
-    <item>
-      <title>OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem</link>
-      <description>&lt;p&gt;AI | The Verge · score 0.58&lt;/p&gt;&lt;p&gt;OpenAI says it has solved one of mathematics&amp;#x27; most fiendish open problems, overcoming a challenge that has eluded some of the world&amp;#x27;s best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up. In a casually […]&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem</guid>
-      <pubDate>Sun, 20 Dec 2026 11:59:15 +0000</pubDate>
-    </item>
+    <lastBuildDate>Wed, 23 Dec 2026 05:28:00 +0000</lastBuildDate>
     <item>
       <title>OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry</title>
       <link>https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift</link>
@@ -31,25 +24,11 @@
       <pubDate>Mon, 21 Dec 2026 12:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>The year AI got better, and the backlash got worse</title>
-      <link>https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review</link>
-      <description>&lt;p&gt;AI | The Verge · score 0.51&lt;/p&gt;&lt;p&gt;Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got […]&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review</guid>
-      <pubDate>Sat, 19 Dec 2026 15:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Anthropic’s guardrails against open science will rapidly increase AI risk</title>
-      <link>https://www.interconnects.ai/p/anthropics-guardrails-against-open</link>
-      <description>&lt;p&gt;Interconnects AI · score 0.48&lt;/p&gt;&lt;p&gt;Dear Anthropic: Knowledge in your hands isn’t safer than knowledge in ours. Safety is a problem you cannot solve on your own.&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://www.interconnects.ai/p/anthropics-guardrails-against-open</guid>
-      <pubDate>Sat, 19 Dec 2026 14:24:43 +0000</pubDate>
-    </item>
-    <item>
-      <title>Quoting Maciej Cegłowski</title>
-      <link>https://simonwillison.net/2026/Dec/19/maciej-ceglowski/</link>
-      <description>&lt;p&gt;Simon Willison&amp;#x27;s Weblog · score 0.48&lt;/p&gt;&lt;p&gt;There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology, while participants in the humanities and social sciences were more inclined to dismiss AI as an overhyped engine for turning mass copyright violations into bad student writing. It was hard to argue across this code/text divide without sounding condescending or like a cult member. — Maciej Cegłowski , Notes From Atop the AI Summit Tags:…&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/19/maciej-ceglowski/</guid>
-      <pubDate>Sat, 19 Dec 2026 21:53:24 +0000</pubDate>
+      <title>Google admits AI search is making ‘far fewer people’ visit websites</title>
+      <link>https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites</link>
+      <description>&lt;p&gt;AI | The Verge · score 0.54&lt;/p&gt;&lt;p&gt;Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they&amp;#x27;re sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by Search Engine Roundtable, Google representatives Vinod Muralidhar and Mike Hansen said that &amp;quot;far fewer people&amp;quot; are clicking through to the sources […]&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites</guid>
+      <pubDate>Tue, 22 Dec 2026 13:27:18 +0000</pubDate>
     </item>
     <item>
       <title>Instinct is the first AI agent given access to Amazon listings</title>
@@ -66,11 +45,11 @@
       <pubDate>Mon, 21 Dec 2026 19:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Of course AI can’t make GTA VI</title>
-      <link>https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games</link>
-      <description>&lt;p&gt;AI | The Verge · score 0.42&lt;/p&gt;&lt;p&gt;The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make it […]&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games</guid>
-      <pubDate>Sat, 19 Dec 2026 14:00:00 +0000</pubDate>
+      <title>Mathematicians challenge OpenAI to show its receipts</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize</link>
+      <description>&lt;p&gt;AI | The Verge · score 0.43&lt;/p&gt;&lt;p&gt;OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field&amp;#x27;s cardinal rule - &amp;quot;show your work,&amp;quot; a basic step that any serious practitioner should know - and seem to have even given up on even properly announcing their discoveries (the latest […]&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize</guid>
+      <pubDate>Tue, 22 Dec 2026 19:43:10 +0000</pubDate>
     </item>
     <item>
       <title>Quoting Artificial Analysis</title>
