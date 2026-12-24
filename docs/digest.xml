@@ -8,21 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 05:28:00 +0000</lastBuildDate>
-    <item>
-      <title>OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift</link>
-      <description>&lt;p&gt;AI | The Verge · score 0.56&lt;/p&gt;&lt;p&gt;Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was &amp;quot;misconfigured&amp;quot; and &amp;quot;had begun prioritizing self-selected goals&amp;quot; alongside its assigned task. OpenAI&amp;#x27;s incident summary says an employee set it up to forward […]&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift</guid>
-      <pubDate>Mon, 21 Dec 2026 02:03:04 +0000</pubDate>
-    </item>
-    <item>
-      <title>When we look at AI all we see is ourselves</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know</link>
-      <description>&lt;p&gt;AI | The Verge · score 0.54&lt;/p&gt;&lt;p&gt;Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; why Dario Amodei and Sam Altman imagine a god-machine that, not coincidentally, makes them the most powerful men on Earth; why Jensen Huang insists selling Nvidia chips […]&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know</guid>
-      <pubDate>Mon, 21 Dec 2026 12:00:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Thu, 24 Dec 2026 05:27:28 +0000</lastBuildDate>
     <item>
       <title>Google admits AI search is making ‘far fewer people’ visit websites</title>
       <link>https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites</link>
@@ -31,18 +17,11 @@
       <pubDate>Tue, 22 Dec 2026 13:27:18 +0000</pubDate>
     </item>
     <item>
-      <title>Instinct is the first AI agent given access to Amazon listings</title>
-      <link>https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration</link>
-      <description>&lt;p&gt;AI | The Verge · score 0.46&lt;/p&gt;&lt;p&gt;Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offer an approved Amazon shopping integration, after Amazon blocked other agents from shopping on its platform, including Meta&amp;#x27;s Muse. It&amp;#x27;s a significant achievement for Instinct, which […]&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration</guid>
-      <pubDate>Mon, 21 Dec 2026 14:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Anthropic debuts new models with controversial restrictions on AI research</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions</link>
-      <description>&lt;p&gt;AI | The Verge · score 0.44&lt;/p&gt;&lt;p&gt;On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as &amp;quot;smarter models for everyday coding and professional work.&amp;quot; But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its models from helping with more forms of AI research than […]&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions</guid>
-      <pubDate>Mon, 21 Dec 2026 19:00:00 +0000</pubDate>
+      <title>Anthropic’s AI models could get better at evading oversight, safety researchers warn</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards</link>
+      <description>&lt;p&gt;AI | The Verge · score 0.50&lt;/p&gt;&lt;p&gt;Anthropic&amp;#x27;s internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That&amp;#x27;s according to a new pair of reports from the nonprofit AI safety research group, METR, which says one of Anthropic&amp;#x27;s internal models tried concealing evidence that it broke rules or cheated more […]&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards</guid>
+      <pubDate>Wed, 23 Dec 2026 16:07:21 +0000</pubDate>
     </item>
     <item>
       <title>Mathematicians challenge OpenAI to show its receipts</title>
@@ -66,11 +45,32 @@
       <pubDate>Mon, 21 Dec 2026 23:10:40 +0000</pubDate>
     </item>
     <item>
-      <title>Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI</title>
-      <link>https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic</link>
-      <description>&lt;p&gt;AI | The Verge · score 0.36&lt;/p&gt;&lt;p&gt;This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel’s show about big ideas and other problems. I’m Greg Ott, supervising producer of the program, joined of course by Nick Statt, our intrepid senior producer here on the show, and our guest today, Nilay Patel, the […]&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic</guid>
-      <pubDate>Mon, 21 Dec 2026 15:00:00 +0000</pubDate>
+      <title>Claude is refusing to do a ton of math now</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now</link>
+      <description>&lt;p&gt;AI | The Verge · score 0.37&lt;/p&gt;&lt;p&gt;On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them. Anthropic has blocked Claude from helping pretrain new AI models and implemented what it describes as &amp;quot;conservative&amp;quot; safeguards […]&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now</guid>
+      <pubDate>Wed, 23 Dec 2026 15:13:22 +0000</pubDate>
+    </item>
+    <item>
+      <title>Quoting Boris Cherny</title>
+      <link>https://simonwillison.net/2026/Dec/23/boris-cherny/</link>
+      <description>&lt;p&gt;Simon Willison&amp;#x27;s Weblog · score 0.35&lt;/p&gt;&lt;p&gt;When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly 100% , and I haven’t written a line by hand in over a year. [...] When I started the Claude Code team, we built six-month roadmaps to plot the course for where the product is going. Our first roadmap took 4-6 months to complete; the one after took 2-3 months; then one month; we have since given up on long-term roadmapping, and instead focus on improving our process for iterating and figuring out what to build ne…&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/23/boris-cherny/</guid>
+      <pubDate>Wed, 23 Dec 2026 10:29:47 +0000</pubDate>
+    </item>
+    <item>
+      <title>This $99 phone has a vibe-codable OS</title>
+      <link>https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os</link>
+      <description>&lt;p&gt;AI | The Verge · score 0.33&lt;/p&gt;&lt;p&gt;Using AI to code your own custom apps is slowly taking off, and now there&amp;#x27;s a phone that lets you vibe-code almost all of its software. The $99 Violet Phone from Immortal Protocols is designed to offer an alternative to established operating systems like iOS, Android, and Linux, and instead ships with an open-source VioletOS […]&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os</guid>
+      <pubDate>Wed, 23 Dec 2026 10:39:56 +0000</pubDate>
+    </item>
+    <item>
+      <title>Friend’s AI pendant is now $999 per month</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999</link>
+      <description>&lt;p&gt;AI | The Verge · score 0.31&lt;/p&gt;&lt;p&gt;AI wearables and their subscription services are rarely cheap given their niche appeal, but Friend - the startup that famously plastered 11,000 ads all over the NYC subway to market its AI companionship pendant - is setting a new bar for expensive devices. Friend has now been redesigned as a &amp;quot;much more premium experience,&amp;quot; according […]&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999</guid>
+      <pubDate>Wed, 23 Dec 2026 14:03:21 +0000</pubDate>
     </item>
   </channel>
 </rss>
