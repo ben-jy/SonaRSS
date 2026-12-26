@@ -8,13 +8,20 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 25 Dec 2026 05:29:09 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 05:27:10 +0000</lastBuildDate>
     <item>
       <title>Anthropic’s AI models could get better at evading oversight, safety researchers warn</title>
       <link>https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards</link>
       <description>&lt;p&gt;AI | The Verge · score 0.50&lt;/p&gt;&lt;p&gt;Anthropic&amp;#x27;s internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That&amp;#x27;s according to a new pair of reports from the nonprofit AI safety research group, METR, which says one of Anthropic&amp;#x27;s internal models tried concealing evidence that it broke rules or cheated more […]&lt;/p&gt;</description>
       <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards</guid>
       <pubDate>Wed, 23 Dec 2026 16:07:21 +0000</pubDate>
+    </item>
+    <item>
+      <title>Disease Foundation</title>
+      <link>https://arxiv.org/abs/2612.41372v1</link>
+      <description>&lt;p&gt;arXiv Query: search_query=all:&amp;quot;foundation model&amp;quot; AND all:medical AND all:segmen… · score 0.45&lt;/p&gt;&lt;p&gt;Vision-language models (VLMs) for medical imaging are predominantly trained to match images with radiology reports using contrastive learning. However, this objective encourages coarse image-text alignment, while diseases may occupy only a few voxels in a 3D CT scan and a few words in a report. As a result, VLMs often miss diseases. We argue that medical foundation models should instead learn fine-grained disease detection and localization, two core tasks of clinical imaging. We introduce Disease Foundation, a foundation model trained with a new pretraining method that learns disease detectio…&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.41372v1</guid>
+      <pubDate>Thu, 24 Dec 2026 18:23:35 +0000</pubDate>
     </item>
     <item>
       <title>Meta employees knew AI answers might ‘drive traffic away from publishers’</title>
@@ -43,13 +50,6 @@
       <description>&lt;p&gt;Simon Willison&amp;#x27;s Weblog · score 0.35&lt;/p&gt;&lt;p&gt;When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly 100% , and I haven’t written a line by hand in over a year. [...] When I started the Claude Code team, we built six-month roadmaps to plot the course for where the product is going. Our first roadmap took 4-6 months to complete; the one after took 2-3 months; then one month; we have since given up on long-term roadmapping, and instead focus on improving our process for iterating and figuring out what to build ne…&lt;/p&gt;</description>
       <guid isPermaLink="true">https://simonwillison.net/2026/Dec/23/boris-cherny/</guid>
       <pubDate>Wed, 23 Dec 2026 10:29:47 +0000</pubDate>
-    </item>
-    <item>
-      <title>This $99 phone has a vibe-codable OS</title>
-      <link>https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os</link>
-      <description>&lt;p&gt;AI | The Verge · score 0.33&lt;/p&gt;&lt;p&gt;Using AI to code your own custom apps is slowly taking off, and now there&amp;#x27;s a phone that lets you vibe-code almost all of its software. The $99 Violet Phone from Immortal Protocols is designed to offer an alternative to established operating systems like iOS, Android, and Linux, and instead ships with an open-source VioletOS […]&lt;/p&gt;</description>
-      <guid isPermaLink="true">https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os</guid>
-      <pubDate>Wed, 23 Dec 2026 10:39:56 +0000</pubDate>
     </item>
     <item>
       <title>Friend’s AI pendant is now $999 per month</title>
